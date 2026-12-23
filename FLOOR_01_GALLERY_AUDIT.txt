@@ -1,0 +1,46 @@
+================================================================================
+GREEN VALLEY RESIDENCES — FLOOR 01 GALLERY AUDIT (PHASE 1)
+================================================================================
+Corrected Checkpoint : C:\Users\PC\Downloads\antigravity-blender-mcp-main\GREEN_VALLEY_RESIDENCES\01_BLEND_FILES\GREEN_VALLEY_RESIDENCES_FLOOR_01_GALLERY_CORRECTED.blend
+Backup Preserved     : GREEN_VALLEY_RESIDENCES_FLOOR_01_TWO_LIFTS_FINAL_BACKUP.blend
+
+1. EXISTING GALLERY PROBLEMS IDENTIFIED (PRE-CORRECTION AUDIT)
+   - Missing dedicated F01_GALLERY collection; passage slabs & tiles were split into 4 segments.
+   - West & East Staircase/Lift Vestibules narrowed to 5'-6" (1.6764 m) vs 6'-0" (1.8288 m) main passage.
+   - Staircase 1 & 2 Floor 01 entry landing covered only South half (Y_rel[-4,0]); half of each 3'-6" fire
+     door opened over an unguarded open stairwell drop with no interior safety guardrail.
+   - All 4 Projecting Balconies (Flats 01, 03, 04, 06) had bare concrete pockets lacking deck finish tiles
+     and missing outer-edge glass railings along X = +-44'-0", leaving exposed exterior drop-offs.
+   - Missing perimeter skirting bands, wall-mounted gallery handrails, and ceiling lighting fixtures.
+
+2. CHANGES MADE & REBUILT GEOMETRY (REAL 3D MESHES INSIDE F01_GALLERY / BALCONIES / STAIRS)
+   - Built SINGLE unified continuous gallery floor slab (F01_Gallery_Continuous_Slab) & continuous warm
+     ivory-beige marble finish (F01_Gallery_Continuous_Marble) connecting West/East Vestibules, Lift 1/2
+     Lobby, Main Common Passage, Open Gallery Area, and all 6 Apartment & 2 Staircase entrances.
+   - Shifted Staircase 1 East wall & Staircase 2 West wall by 6" (0.1524 m) outward so West & East Gallery
+     Vestibules match the uniform 6'-0" (1.8288 m) clear walking width throughout.
+   - Built full Staircase 1 & 2 Entry Landings (x[-31.0,-26.25] / [+26.25,+31.0], y[-4.0,+4.0]),
+     marble finish tiles, and interior tempered glass + matte bronze guardrails protecting stairwell drops.
+   - Extended all 4 Balconies' decks & continuous glass/bronze railings across pocket recesses to Master Bed walls.
+   - Added matte bronze perimeter skirting (skipping every doorway), wall handrails, & 7 warm ceiling lights.
+
+3. VERIFIED MEASUREMENTS FROM BLENDER MESHES
+   - Gallery Overall X Span         : 16.0020 m (52.50 ft / 52'-6")
+   - Gallery Overall Y Span         : 4.1148 m (13.50 ft / 13'-6")
+   - Gallery Structural Slab Z      : 3.4290 .. 3.6576 m (0.2286 m = 9" thick)
+   - Gallery Marble FFL Z           : 3.6576 .. 3.6776 m
+   - Main Passage Clear Width (N-S) : 1.8288 m (6.00 ft / 6'-0")
+   - West Vestibule Clear Width (E-W): 1.8288 m (6.00 ft / 6'-0")
+   - East Vestibule Clear Width (E-W): 1.8288 m (6.00 ft / 6'-0") from Duct 2/4 East wall to Stair 2 West wall
+   - Open Area E of Lift 2 (X x Y)  : 4.8006 m x 3.8862 m (15.75 x 12.75 ft clear to Duct 2/4) + 1.8288 m East Vestibule
+   - Staircase-to-Gallery Span (E-W): 8.6106 m (28.25 ft unobstructed from Lift 2 East wall to Stair 2 door)
+   - Balcony Railing Type & Height  : 1.05 m matte bronze top rail + tempered safety glass + pocket seal (True)
+   - Staircase Entry Guardrail H    : 1.020 m (matte bronze top rail + tempered glass)
+   - Staircase Entry Door Clearance : 1.4478 m (4.75 ft = 4'-0" before step 1)
+   - Railing/Skirting vs Door Hits  : 0 collisions
+
+4. UNRESOLVED GROUND FLOOR / STRUCTURAL CONCERNS (DOCUMENTED HONESTLY)
+   - GF columns STR_Col_GF_X3_Y3 (-2.2, 3.6) & X4_Y3 (2.2, 3.6) conflict with Floor 01 Common/Open Gallery.
+   - GF central lifts (X[-2.05,2.05], facing South) & central staircase (Zmax=5.91m) conflict with F01 Lifts & Flat 02/Passage.
+   - Outer West/East wings (3.405 m) & North wing (3.188 m + 1.524 m balconies) cantilever past GF columns.
+   - Qualified structural engineering review required before construction; GF kept untouched per Option A.

@@ -1,0 +1,31 @@
+================================================================================
+FLOOR ELEVATION REPORT - GREEN VALLEY RESIDENCES
+================================================================================
+Constant Floor-to-Floor Height : 3.2004 m (10.50 ft = 10'-6")
+Structural Slab Thickness      : 0.2286 m (0.75 ft = 9")
+Clear Wall Height              : 2.9718 m (9.75 ft = 9'-9")
+
+LEVEL            SLAB_Z_MIN (m)   SLAB_Z_MAX / FFL (m)   WALL_TOP_Z (m)   OBJECTS
+----------------------------------------------------------------------------------
+Ground Floor     0.0000           0.2800 (lobby floor)   3.4290           (GF)
+FLOOR_01         3.4290           3.6576                 6.6294           934
+FLOOR_02         6.6294           6.8580                 9.8298           922
+FLOOR_03         9.8298           10.0584                13.0302          922
+FLOOR_04         13.0302          13.2588                16.2306          922
+FLOOR_05         16.2306          16.4592                19.4310          922
+FLOOR_06         19.4310          19.6596                22.6314          922
+FLOOR_07         22.6314          22.8600                25.8318          922
+FLOOR_08         25.8318          26.0604                29.0322          922
+FLOOR_09         29.0322          29.2608                32.2326          922
+FLOOR_10         32.2326          32.4612                35.4330          922
+ROOF SLAB        35.4330          35.6616 (FFL)          --               (29)
+ROOF SCREED      35.6616          35.6916 (Screed Top)   --               (27)
+ROOF PARAPET     35.6616          --                     36.8116 / 36.8816 coping
+STAIR MUMTY (x2) 35.6616          38.8620 (Slab Bottom)  39.0906 / 39.1706 coping
+LIFT OVERRUN     35.6616          39.6500 (Slab Bottom)  39.8800 / 39.9600 coping
+
+Notes:
+- FLOOR_11 does not exist (verified False).
+- Every floor slab top equals the floor-above slab bottom minus 0.2286 m and matches
+  wall_top of the floor below exactly (0.0000 m gap).
+================================================================================

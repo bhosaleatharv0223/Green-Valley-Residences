@@ -1,0 +1,337 @@
+{
+  "total_2bhk_detected": 40,
+  "total_2bhk_upgraded": 40,
+  "hall_upgrades_completed": 40,
+  "bedroom_upgrades_completed": 40,
+  "kitchen_upgrades_completed": 40,
+  "one_bhk_apartments_modified": 0,
+  "one_bhk_objects_still_intact": 240,
+  "old_2bhk_placeholders_removed": 270,
+  "remaining_2bhk_placeholders": 0,
+  "linked_prefab_objects_created": 4758,
+  "duplicate_furniture_issues": 0,
+  "symmetry_y_mid": 1.8505,
+  "floor_z_step": 3.2004,
+  "flats": [
+    {
+      "id": "F01_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 0.0,
+      "objects": 122
+    },
+    {
+      "id": "F01_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 0.0,
+      "objects": 122
+    },
+    {
+      "id": "F01_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 0.0,
+      "objects": 122
+    },
+    {
+      "id": "F01_Flat06",
+      "role": "reference",
+      "mx": 1,
+      "my": 1,
+      "dz": 0.0,
+      "objects": 122
+    },
+    {
+      "id": "F02_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 3.2004,
+      "objects": 122
+    },
+    {
+      "id": "F02_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 3.2004,
+      "objects": 122
+    },
+    {
+      "id": "F02_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 3.2004,
+      "objects": 122
+    },
+    {
+      "id": "F02_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 3.2004,
+      "objects": 122
+    },
+    {
+      "id": "F03_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 6.4008,
+      "objects": 122
+    },
+    {
+      "id": "F03_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 6.4008,
+      "objects": 122
+    },
+    {
+      "id": "F03_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 6.4008,
+      "objects": 122
+    },
+    {
+      "id": "F03_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 6.4008,
+      "objects": 122
+    },
+    {
+      "id": "F04_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 9.6012,
+      "objects": 122
+    },
+    {
+      "id": "F04_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 9.6012,
+      "objects": 122
+    },
+    {
+      "id": "F04_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 9.6012,
+      "objects": 122
+    },
+    {
+      "id": "F04_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 9.6012,
+      "objects": 122
+    },
+    {
+      "id": "F05_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 12.8016,
+      "objects": 122
+    },
+    {
+      "id": "F05_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 12.8016,
+      "objects": 122
+    },
+    {
+      "id": "F05_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 12.8016,
+      "objects": 122
+    },
+    {
+      "id": "F05_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 12.8016,
+      "objects": 122
+    },
+    {
+      "id": "F06_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 16.002,
+      "objects": 122
+    },
+    {
+      "id": "F06_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 16.002,
+      "objects": 122
+    },
+    {
+      "id": "F06_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 16.002,
+      "objects": 122
+    },
+    {
+      "id": "F06_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 16.002,
+      "objects": 122
+    },
+    {
+      "id": "F07_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 19.2024,
+      "objects": 122
+    },
+    {
+      "id": "F07_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 19.2024,
+      "objects": 122
+    },
+    {
+      "id": "F07_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 19.2024,
+      "objects": 122
+    },
+    {
+      "id": "F07_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 19.2024,
+      "objects": 122
+    },
+    {
+      "id": "F08_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 22.4028,
+      "objects": 122
+    },
+    {
+      "id": "F08_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 22.4028,
+      "objects": 122
+    },
+    {
+      "id": "F08_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 22.4028,
+      "objects": 122
+    },
+    {
+      "id": "F08_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 22.4028,
+      "objects": 122
+    },
+    {
+      "id": "F09_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 25.6032,
+      "objects": 122
+    },
+    {
+      "id": "F09_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 25.6032,
+      "objects": 122
+    },
+    {
+      "id": "F09_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 25.6032,
+      "objects": 122
+    },
+    {
+      "id": "F09_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 25.6032,
+      "objects": 122
+    },
+    {
+      "id": "F10_Flat01",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": -1,
+      "dz": 28.8036,
+      "objects": 122
+    },
+    {
+      "id": "F10_Flat03",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": -1,
+      "dz": 28.8036,
+      "objects": 122
+    },
+    {
+      "id": "F10_Flat04",
+      "role": "linked_prefab",
+      "mx": -1,
+      "my": 1,
+      "dz": 28.8036,
+      "objects": 122
+    },
+    {
+      "id": "F10_Flat06",
+      "role": "linked_prefab",
+      "mx": 1,
+      "my": 1,
+      "dz": 28.8036,
+      "objects": 122
+    }
+  ]
+}

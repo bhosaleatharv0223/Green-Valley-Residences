@@ -1,0 +1,36 @@
+================================================================================
+DUCT ALIGNMENT REPORT - GREEN VALLEY RESIDENCES
+================================================================================
+Configuration : 4 Vertical Service & Ventilation Ducts (Duct 1..4) aligned
+                identically across FLOOR_01 .. FLOOR_10 and ROOF_AND_TERRACE.
+
+1. CLEAR INTERIOR DUCT BOUNDS (WORLD COORDINATES IN METERS)
+--------------------------------------------------------------------------------
+- Duct 1 (NW, between Flat 01 & Flat 02) : X = [-5.9436, -4.4196] (1.5240 m = 5'-0")
+                                            Y = [+4.1365, +6.5749] (2.4384 m = 8'-0")
+- Duct 2 (NE, between Flat 02 & Flat 03) : X = [+4.4196, +5.9436] (1.5240 m = 5'-0")
+                                            Y = [+4.1365, +6.5749] (2.4384 m = 8'-0")
+- Duct 3 (SW, between Flat 04 & Flat 05) : X = [-5.9436, -4.4196] (1.5240 m = 5'-0")
+                                            Y = [-2.8739, -0.4355] (2.4384 m = 8'-0")
+- Duct 4 (SE, between Flat 05 & Flat 06) : X = [+4.4196, +5.9436] (1.5240 m = 5'-0")
+                                            Y = [-2.8739, -0.4355] (2.4384 m = 8'-0")
+Adjacent Open Light Wells (North of Duct 1/2: Y = 6.8035..12.3280; South of Duct 3/4:
+Y = -8.6270..-3.1025) are likewise open to sky on every floor and terrace.
+
+2. ZERO-INTERSECTION PROOF (FLOOR_01 .. FLOOR_10 + ROOF_AND_TERRACE)
+--------------------------------------------------------------------------------
+- Mesh AABB Intersection Check across all 9,220+ building mesh objects in F01..F10 + ROOF:
+  Total intrusions into Duct 1..4 clear zones = 0 (duct_aabb_hits = []).
+- Vertical Raycast Proof (depsgraph scene.ray_cast from Z = 3.50 m -> sky):
+  * Duct 1 Center (-5.1816, +5.3557) : [] (0 hits, unobstructed to sky)
+  * Duct 2 Center (+5.1816, +5.3557) : [] (0 hits, unobstructed to sky)
+  * Duct 3 Center (-5.1816, -1.6547) : [] (0 hits, unobstructed to sky)
+  * Duct 4 Center (+5.1816, -1.6547) : [] (0 hits, unobstructed to sky)
+- Roof Parapets & Copings: 1.15 m parapet walls + flush charcoal copings enclose all 4 ducts
+  and light wells at Z = 35.6616..36.8816 m with 0 inward overhang into clear duct space.
+
+3. GROUND FLOOR CONDITION (DOCUMENTED)
+--------------------------------------------------------------------------------
+- Beneath F01 (below Z = 3.4290 m), the preserved Ground Floor wing ceilings (REF_Ceil_Wing_W/E
+  at Z = 3.30..3.42 m) cover the Ground Floor lobby beneath Duct 1..4 since GF lacks residential shafts.
+================================================================================

@@ -1,0 +1,31 @@
+================================================================================
+GREEN VALLEY RESIDENCES — FLOOR 02 GEOMETRY, LIGHT & STRUCTURAL AUDIT
+================================================================================
+Model File : C:\Users\PC\Downloads\antigravity-blender-mcp-main\GREEN_VALLEY_RESIDENCES\01_BLEND_FILES\GREEN_VALLEY_RESIDENCES_FLOOR_02_COMPLETED.blend
+
+1. FLOOR 02 GEOMETRY VERIFICATION CHECKLIST
+   [PASS] Apartments on Floor 02    : 6 (4 x 2 BHK: Flats 01,03,04,06; 2 x 1 BHK: Flats 02,05)
+   [PASS] Passenger Lifts           : 2 (F02_LIFT_01 & F02_LIFT_02, 2.4384 x 1.8288 m shafts, open vertically)
+   [PASS] Staircases                : 2 (F02_STAIRCASE_01 & F02_STAIRCASE_02, 2.4384 m clear, connected at Z=6.858m)
+   [PASS] Service Ducts             : 4 (Duct 1..4, 1.5240 x 2.4384 m vertically aligned; slab/furn hits = 0)
+   [PASS] Continuous Gallery        : F02_GALLERY identical continuous slab, marble, skirting, handrails & sconces
+   [PASS] Site Duplication Check    : 0 non-F02 objects inside FLOOR_02; SITE_AND_ENVIRONMENT preserved
+   [PASS] Vertical Elevation Offset : Exact +3.2004 m (max XY err 0.000001 m, max DZ err 0.000001 m)
+
+2. NATURAL LIGHT, VENTILATION & PRIVACY CHECK (SECTION 14)
+   - Bedrooms: Every Master Bedroom & Bedroom 2 receives exterior wall windows; Flat 02/05 Bedrooms face N/S exterior.
+   - Living Rooms & Dining: Flats 01/03/04/06 receive light via North/South Balcony sliding doors + Dining alcove;
+     note that Living Room alcoves beside Staircases 1 & 2 rely on borrow-light from Dining & Gallery.
+   - Kitchens & Bathrooms: Kitchens (Flats 01..06) & Toilets have direct exterior windows/vents or vent via Ducts 1..4.
+   - Balcony Railings: 1.05 m glass/bronze railings sit clear of all bedroom window sills (no obstruction).
+   - Privacy & Noise Note: Flat 05 North Bedroom/Bath shares wall with Lift 1/2 shaft; Flat 01/03/04/06 Bedroom 2
+     shares a 9" masonry wall with Staircases 1 & 2 (acoustic insulation recommended for construction detailing).
+
+3. UNRESOLVED STRUCTURAL COORDINATION FLAGS (SECTION 13 — FOR STRUCTURAL ENGINEER)
+   - Ground Floor (05_BUILDING_STRUCTURE, 10_LIFTS_AND_STAIRCASES) remains untouched per Option A.
+   - Multi-story vertical loads from Floor 01 + Floor 02 now amplify the documented GF conflicts:
+     1) 3.405 m West/East perimeter cantilevers & 3.188 m North cantilever (+1.524 m balconies) lack GF columns below.
+     2) GF columns X3_Y3 (-2.2, 3.6) & X4_Y3 (2.2, 3.6) clash with Common/Open Gallery slab span.
+     3) GF central lifts (X[-2.05,2.05], South-facing) & central stair conflict with F01/F02 Lift 1/2 & Flat 02.
+     4) Staircase 1 & 2 lack Ground-to-Floor-01 flights below Z = 3.6576 m.
+   - No structural safety is claimed; structural engineering & foundation coordination are required before build.

@@ -1,0 +1,4296 @@
+{
+  "old_doors_removed": 305,
+  "new_doors_created": 305,
+  "by_category": {
+    "INTERNAL_ROOM": 220,
+    "APARTMENT_ENTRANCE": 60,
+    "STAIRCASE_ACCESS": 24,
+    "SERVICE_ROOM": 1
+  },
+  "by_floor": {
+    "F01": 30,
+    "F02": 30,
+    "F03": 30,
+    "F04": 30,
+    "F05": 30,
+    "F06": 30,
+    "F07": 30,
+    "F08": 30,
+    "F09": 30,
+    "F10": 30,
+    "GF": 2,
+    "ROOF": 3
+  },
+  "doors": [
+    {
+      "door_id": "NEW_F01_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        4.713
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F01_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        4.713
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 270.0
+    },
+    {
+      "door_id": "NEW_F01_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F01_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F01_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F01_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F01_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F01_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F01_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 1,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        4.713
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F01_Flat01_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        4.713
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_Flat02_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        4.713
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_Flat03_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F01_Flat04_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        4.713
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 270.0
+    },
+    {
+      "door_id": "NEW_F01_Flat05_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F01_Flat06_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        4.713
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F01_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 1,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F01_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 1,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        4.713
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        7.913
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F02_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        7.913
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F02_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F02_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F02_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F02_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 2,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        7.913
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F02_Flat07_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        7.913
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_Flat08_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        7.913
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_Flat09_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F02_Flat10_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        7.913
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_Flat11_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_Flat12_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        7.913
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F02_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 2,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F02_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 2,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        7.913
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        11.113
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F03_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        11.113
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F03_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F03_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F03_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F03_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 3,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        11.113
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F03_Flat13_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        11.113
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_Flat14_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        11.113
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_Flat15_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F03_Flat16_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        11.113
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_Flat17_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_Flat18_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        11.113
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F03_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 3,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F03_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 3,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        11.113
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        14.314
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F04_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        14.314
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F04_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F04_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F04_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F04_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 4,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        14.314
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F04_Flat19_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        14.314
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_Flat20_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        14.314
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_Flat21_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F04_Flat22_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        14.314
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_Flat23_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_Flat24_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        14.314
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F04_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 4,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F04_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 4,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        14.314
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        17.514
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F05_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        17.514
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F05_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F05_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F05_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F05_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 5,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        17.514
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F05_Flat25_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        17.514
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_Flat26_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        17.514
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_Flat27_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F05_Flat28_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        17.514
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_Flat29_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_Flat30_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        17.514
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F05_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 5,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F05_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 5,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        17.514
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        20.715
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F06_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        20.715
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F06_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F06_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F06_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F06_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 6,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        20.715
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F06_Flat31_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        20.715
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_Flat32_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        20.715
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_Flat33_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F06_Flat34_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        20.715
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_Flat35_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_Flat36_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        20.715
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F06_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 6,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F06_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 6,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        20.715
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        23.915
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F07_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        23.915
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F07_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F07_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F07_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F07_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 7,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        23.915
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F07_Flat37_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        23.915
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_Flat38_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        23.915
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_Flat39_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F07_Flat40_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        23.915
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_Flat41_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_Flat42_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        23.915
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F07_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 7,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F07_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 7,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        23.915
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        27.115
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F08_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        27.115
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F08_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F08_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F08_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F08_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 8,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        27.115
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F08_Flat43_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        27.115
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_Flat44_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        27.115
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_Flat45_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F08_Flat46_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        27.115
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_Flat47_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_Flat48_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        27.115
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F08_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 8,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F08_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 8,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        27.115
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        30.316
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F09_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        30.316
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F09_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F09_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F09_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F09_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 9,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        30.316
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F09_Flat49_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        30.316
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_Flat50_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        30.316
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_Flat51_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F09_Flat52_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        30.316
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_Flat53_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_Flat54_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        30.316
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F09_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 9,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F09_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 9,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        30.316
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F01_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        6.099,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_F01_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        9.851,
+        33.516
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_F01_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        7.319,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_F01_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        6.099,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_F02_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        9.09,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_F02_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        5.429,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_F02_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        6.831,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_F03_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        6.099,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F03_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        9.851,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_F03_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        7.319,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F03_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        6.099,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F04_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -10.439,
+        -2.398,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F10_F04_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -9.583,
+        -6.15,
+        33.516
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_F04_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -11.811,
+        -3.618,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F10_F04_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -13.792,
+        -2.398,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F10_F05_Bath1_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.079,
+        -5.389,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_F05_Bath2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -1.728,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F10_F05_Bed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -1.067,
+        -3.13,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": -180.0
+    },
+    {
+      "door_id": "NEW_F10_F06_Bed2_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        10.439,
+        -2.398,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F06_CToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        9.583,
+        -6.15,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_F06_MBed_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.779,
+      "height_m": 2.07,
+      "hinge_blender": [
+        11.811,
+        -3.618,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_F06_MToil_Door",
+      "category": "INTERNAL_ROOM",
+      "floor": 10,
+      "width_m": 0.687,
+      "height_m": 2.07,
+      "hinge_blender": [
+        13.792,
+        -2.398,
+        33.516
+      ],
+      "closed_deg": -90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_F10_Flat55_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        33.516
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_Flat56_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        33.516
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_Flat57_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0
+    },
+    {
+      "door_id": "NEW_F10_Flat58_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        33.516
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_Flat59_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.9,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_Flat60_Door",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "width_m": 0.87,
+      "height_m": 2.07,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        33.516
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0
+    },
+    {
+      "door_id": "NEW_F10_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 10,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_F10_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 10,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        33.516
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_GF_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 0,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        1.33
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    },
+    {
+      "door_id": "NEW_GF_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 0,
+      "width_m": 0.992,
+      "height_m": 2.07,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        1.33
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_ROOF_Lift_MachineRoom_Door",
+      "category": "SERVICE_ROOM",
+      "floor": 11,
+      "width_m": 0.9,
+      "height_m": 2.15,
+      "hinge_blender": [
+        -0.71,
+        0.4,
+        36.736
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_ROOF_Staircase01_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 11,
+      "width_m": 0.967,
+      "height_m": 2.15,
+      "hinge_blender": [
+        -8.115,
+        1.367,
+        36.737
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 0.0
+    },
+    {
+      "door_id": "NEW_ROOF_Staircase02_Door",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 11,
+      "width_m": 0.967,
+      "height_m": 2.15,
+      "hinge_blender": [
+        8.115,
+        1.367,
+        36.737
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 180.0
+    }
+  ]
+}

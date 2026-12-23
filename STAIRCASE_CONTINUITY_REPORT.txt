@@ -1,0 +1,45 @@
+================================================================================
+STAIRCASE CONTINUITY REPORT - GREEN VALLEY RESIDENCES
+================================================================================
+System Configuration : Dual Independent Dog-Legged Concrete Staircases
+                       (Staircase 1 on West Wing, Staircase 2 on East Wing)
+
+1. PLAN GEOMETRY & ALIGNMENT (VERIFIED ACROSS FLOOR_01 .. FLOOR_10 + ROOF MUMTIES)
+--------------------------------------------------------------------------------
+- Staircase 1 Envelope : X = [-14.0208, -8.0010] m, Y = [0.4027, 3.2983] m
+                         Clear interior width = 2.4384 m (8'-0"); Entry from West Passage X = -8.0010 m.
+- Staircase 2 Envelope : X = [ +8.0010,+14.0208] m, Y = [0.4027, 3.2983] m
+                         Clear interior width = 2.4384 m (8'-0"); Entry from East Passage X = +8.0010 m.
+- Max XY Shaft Drift (F01..F10) : 0.000000 m.
+- Each Floor Configuration      : Entry Landing + 10-step Flight 1 -> Mid-Landing -> 10-step Flight 2
+                                  + Steel Balustrade Handrails & Glass Landing Guardrail.
+
+2. FLIGHT-TO-LANDING VERTICAL CONTINUITY (ALL 20 FLOOR TRANSITIONS VERIFIED)
+--------------------------------------------------------------------------------
+Measured Z of F*_Stair{1,2}_F2_Step10 top vs next floor EntryFloor top (m):
+- F01 -> F02   : 6.8580 == 6.8580 (dz = 0.000000 m) [Stair 1 & Stair 2]
+- F02 -> F03   : 10.0584 == 10.0584 (dz = 0.000000 m)
+- F03 -> F04   : 13.2588 == 13.2588 (dz = 0.000001 m)
+- F04 -> F05   : 16.4592 == 16.4592 (dz = 0.000000 m)
+- F05 -> F06   : 19.6596 == 19.6596 (dz = 0.000000 m)
+- F06 -> F07   : 22.8600 == 22.8600 (dz = 0.000002 m)
+- F07 -> F08   : 26.0604 == 26.0604 (dz = 0.000000 m)
+- F08 -> F09   : 29.2608 == 29.2608 (dz = 0.000000 m)
+- F09 -> F10   : 32.4612 == 32.4612 (dz = 0.000000 m)
+- F10 -> ROOF  : 35.6616 == 35.6616 (dz = 0.000004 m)
+Maximum Vertical Error Across All 20 Transitions : 0.000004 m (0.004 mm).
+
+3. ROOF STAIRCASE MUMTIES (TERRACE ACCESS)
+--------------------------------------------------------------------------------
+- Both Staircase 1 & Staircase 2 continue cleanly into enclosed concrete/beige Mumty Structures
+  (Z = 35.6616..38.8620 m, roof slab 38.8620..39.0906 m, charcoal coping ..39.1706 m).
+- Stairwell cutouts in the Roof Slab (X = [-13.7922,-9.4488] & [9.4488,13.7922], Y = [0.6313,3.0697])
+  remain open for Flight 2 arrival at Z = 35.6616 m, protected by terrace guardrails and Mumty
+  terrace access doors (Z = 35.6616..37.8616 m) plus daylight windows on the East/West facades.
+
+4. GROUND FLOOR STAIR CONNECTION CONFLICT (DOCUMENTED, UNMODIFIED)
+--------------------------------------------------------------------------------
+- Ground Floor staircase in 10_LIFTS_AND_STAIRCASES lies in the center (X = [-1.80, +1.80] m,
+  Y = [4.385, 8.325] m), NOT beneath F01..F10 Staircase 1 (X = -14.02..-8.00 m) or Staircase 2
+  (X = +8.00..+14.02 m). GF flights under Stair 1 & 2 remain to be coordinated in GF phase.
+================================================================================

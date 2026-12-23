@@ -1,0 +1,22 @@
+{
+  "total_1bhk_identified": 20,
+  "total_1bhk_updated": 20,
+  "floors_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "halls_and_kitchens_updated": 20,
+  "bedrooms_and_balconies_updated": 20,
+  "total_old_objects_archived": 304,
+  "total_linked_objects_created": 4047,
+  "two_bhk_modified": 0,
+  "failed_units": []
+}

@@ -1,0 +1,2816 @@
+{
+  "total_operable_door_leaves": 351,
+  "hinged_interactive_doors": 305,
+  "lift_landing_leaves": 44,
+  "main_entrance_sliding_leaves": 2,
+  "doors": [
+    {
+      "id": "F01_Door_F01_Bed2_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F01_CToil_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F01_MBed_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F01_MToil_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F02_Bath1_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F02_Bath2_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F02_Bed_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F03_Bed2_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F03_CToil_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F03_MBed_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F03_MToil_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F04_Bed2_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F04_CToil_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F04_MBed_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F04_MToil_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F05_Bath1_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F05_Bath2_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F05_Bed_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F06_Bed2_Leaf",
+      "floor": "Floor 01",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F06_CToil_Leaf",
+      "floor": "Floor 01",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F06_MBed_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_F06_MToil_Leaf",
+      "floor": "Floor 01",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat01_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat02_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat03_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat04_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat05_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Flat06_Main_Leaf",
+      "floor": "Floor 01",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 01",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 01",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F01_Bed2_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F01_CToil_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F01_MBed_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F01_MToil_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F02_Bath1_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F02_Bath2_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F02_Bed_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F03_Bed2_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F03_CToil_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F03_MBed_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F03_MToil_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F04_Bed2_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F04_CToil_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F04_MBed_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F04_MToil_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F05_Bath1_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F05_Bath2_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F05_Bed_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F06_Bed2_Leaf",
+      "floor": "Floor 02",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F06_CToil_Leaf",
+      "floor": "Floor 02",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F06_MBed_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_F06_MToil_Leaf",
+      "floor": "Floor 02",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat01_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat02_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat03_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat04_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat05_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Flat06_Main_Leaf",
+      "floor": "Floor 02",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 02",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 02",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F01_Bed2_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F01_CToil_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F01_MBed_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F01_MToil_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F02_Bath1_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F02_Bath2_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F02_Bed_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F03_Bed2_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F03_CToil_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F03_MBed_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F03_MToil_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F04_Bed2_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F04_CToil_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F04_MBed_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F04_MToil_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F05_Bath1_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F05_Bath2_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F05_Bed_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F06_Bed2_Leaf",
+      "floor": "Floor 03",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F06_CToil_Leaf",
+      "floor": "Floor 03",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F06_MBed_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_F06_MToil_Leaf",
+      "floor": "Floor 03",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat01_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat02_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat03_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat04_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat05_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Flat06_Main_Leaf",
+      "floor": "Floor 03",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 03",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 03",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F01_Bed2_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F01_CToil_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F01_MBed_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F01_MToil_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F02_Bath1_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F02_Bath2_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F02_Bed_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F03_Bed2_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F03_CToil_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F03_MBed_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F03_MToil_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F04_Bed2_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F04_CToil_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F04_MBed_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F04_MToil_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F05_Bath1_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F05_Bath2_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F05_Bed_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F06_Bed2_Leaf",
+      "floor": "Floor 04",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F06_CToil_Leaf",
+      "floor": "Floor 04",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F06_MBed_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_F06_MToil_Leaf",
+      "floor": "Floor 04",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat01_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat02_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat03_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat04_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat05_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Flat06_Main_Leaf",
+      "floor": "Floor 04",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 04",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 04",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F01_Bed2_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F01_CToil_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F01_MBed_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F01_MToil_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F02_Bath1_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F02_Bath2_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F02_Bed_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F03_Bed2_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F03_CToil_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F03_MBed_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F03_MToil_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F04_Bed2_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F04_CToil_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F04_MBed_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F04_MToil_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F05_Bath1_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F05_Bath2_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F05_Bed_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F06_Bed2_Leaf",
+      "floor": "Floor 05",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F06_CToil_Leaf",
+      "floor": "Floor 05",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F06_MBed_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_F06_MToil_Leaf",
+      "floor": "Floor 05",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat01_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat02_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat03_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat04_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat05_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Flat06_Main_Leaf",
+      "floor": "Floor 05",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 05",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 05",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F01_Bed2_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F01_CToil_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F01_MBed_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F01_MToil_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F02_Bath1_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F02_Bath2_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F02_Bed_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F03_Bed2_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F03_CToil_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F03_MBed_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F03_MToil_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F04_Bed2_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F04_CToil_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F04_MBed_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F04_MToil_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F05_Bath1_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F05_Bath2_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F05_Bed_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F06_Bed2_Leaf",
+      "floor": "Floor 06",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F06_CToil_Leaf",
+      "floor": "Floor 06",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F06_MBed_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_F06_MToil_Leaf",
+      "floor": "Floor 06",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat01_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat02_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat03_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat04_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat05_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Flat06_Main_Leaf",
+      "floor": "Floor 06",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 06",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 06",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F01_Bed2_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F01_CToil_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F01_MBed_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F01_MToil_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F02_Bath1_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F02_Bath2_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F02_Bed_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F03_Bed2_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F03_CToil_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F03_MBed_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F03_MToil_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F04_Bed2_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F04_CToil_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F04_MBed_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F04_MToil_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F05_Bath1_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F05_Bath2_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F05_Bed_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F06_Bed2_Leaf",
+      "floor": "Floor 07",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F06_CToil_Leaf",
+      "floor": "Floor 07",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F06_MBed_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_F06_MToil_Leaf",
+      "floor": "Floor 07",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat01_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat02_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat03_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat04_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat05_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Flat06_Main_Leaf",
+      "floor": "Floor 07",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 07",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 07",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F01_Bed2_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F01_CToil_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F01_MBed_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F01_MToil_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F02_Bath1_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F02_Bath2_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F02_Bed_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F03_Bed2_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F03_CToil_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F03_MBed_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F03_MToil_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F04_Bed2_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F04_CToil_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F04_MBed_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F04_MToil_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F05_Bath1_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F05_Bath2_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F05_Bed_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F06_Bed2_Leaf",
+      "floor": "Floor 08",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F06_CToil_Leaf",
+      "floor": "Floor 08",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F06_MBed_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_F06_MToil_Leaf",
+      "floor": "Floor 08",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat01_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat02_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat03_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat04_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat05_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Flat06_Main_Leaf",
+      "floor": "Floor 08",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 08",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 08",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F01_Bed2_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F01_CToil_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F01_MBed_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F01_MToil_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F02_Bath1_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F02_Bath2_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F02_Bed_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F03_Bed2_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F03_CToil_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F03_MBed_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F03_MToil_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F04_Bed2_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F04_CToil_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F04_MBed_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F04_MToil_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F05_Bath1_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F05_Bath2_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F05_Bed_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F06_Bed2_Leaf",
+      "floor": "Floor 09",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F06_CToil_Leaf",
+      "floor": "Floor 09",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F06_MBed_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_F06_MToil_Leaf",
+      "floor": "Floor 09",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat01_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat02_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat03_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat04_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat05_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Flat06_Main_Leaf",
+      "floor": "Floor 09",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 09",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 09",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F01_Bed2_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F01_CToil_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F01_MBed_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F01_MToil_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F02_Bath1_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F02_Bath2_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F02_Bed_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F03_Bed2_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F03_CToil_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F03_MBed_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F03_MToil_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F04_Bed2_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F04_CToil_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F04_MBed_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F04_MToil_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F05_Bath1_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F05_Bath2_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F05_Bed_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F06_Bed2_Leaf",
+      "floor": "Floor 10",
+      "category": "BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F06_CToil_Leaf",
+      "floor": "Floor 10",
+      "category": "BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F06_MBed_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BEDROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_F06_MToil_Leaf",
+      "floor": "Floor 10",
+      "category": "MASTER_BATHROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat01_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat02_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat03_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat04_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat05_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Flat06_Main_Leaf",
+      "floor": "Floor 10",
+      "category": "APARTMENT_ENTRANCE",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Stair1_Fire_Leaf",
+      "floor": "Floor 10",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Door_Stair2_Fire_Leaf",
+      "floor": "Floor 10",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Door_Stair1_Fire_Leaf",
+      "floor": "Ground",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Door_Stair2_Fire_Leaf",
+      "floor": "Ground",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "ROOF_Lift_MR_Door_Leaf",
+      "floor": "Roof",
+      "category": "MACHINE_ROOM",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "ROOF_Stair1_Mumty_DoorLeaf",
+      "floor": "Roof",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "ROOF_Stair2_Mumty_DoorLeaf",
+      "floor": "Roof",
+      "category": "STAIRCASE_ACCESS",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_COLLIDER",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Lift1_Door_L",
+      "floor": "Floor 01",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Lift1_Door_R",
+      "floor": "Floor 01",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Lift2_Door_L",
+      "floor": "Floor 01",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F01_Lift2_Door_R",
+      "floor": "Floor 01",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Lift1_Door_L",
+      "floor": "Floor 02",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Lift1_Door_R",
+      "floor": "Floor 02",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Lift2_Door_L",
+      "floor": "Floor 02",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F02_Lift2_Door_R",
+      "floor": "Floor 02",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Lift1_Door_L",
+      "floor": "Floor 03",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Lift1_Door_R",
+      "floor": "Floor 03",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Lift2_Door_L",
+      "floor": "Floor 03",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F03_Lift2_Door_R",
+      "floor": "Floor 03",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Lift1_Door_L",
+      "floor": "Floor 04",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Lift1_Door_R",
+      "floor": "Floor 04",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Lift2_Door_L",
+      "floor": "Floor 04",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F04_Lift2_Door_R",
+      "floor": "Floor 04",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Lift1_Door_L",
+      "floor": "Floor 05",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Lift1_Door_R",
+      "floor": "Floor 05",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Lift2_Door_L",
+      "floor": "Floor 05",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F05_Lift2_Door_R",
+      "floor": "Floor 05",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Lift1_Door_L",
+      "floor": "Floor 06",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Lift1_Door_R",
+      "floor": "Floor 06",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Lift2_Door_L",
+      "floor": "Floor 06",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F06_Lift2_Door_R",
+      "floor": "Floor 06",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Lift1_Door_L",
+      "floor": "Floor 07",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Lift1_Door_R",
+      "floor": "Floor 07",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Lift2_Door_L",
+      "floor": "Floor 07",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F07_Lift2_Door_R",
+      "floor": "Floor 07",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Lift1_Door_L",
+      "floor": "Floor 08",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Lift1_Door_R",
+      "floor": "Floor 08",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Lift2_Door_L",
+      "floor": "Floor 08",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F08_Lift2_Door_R",
+      "floor": "Floor 08",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Lift1_Door_L",
+      "floor": "Floor 09",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Lift1_Door_R",
+      "floor": "Floor 09",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Lift2_Door_L",
+      "floor": "Floor 09",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F09_Lift2_Door_R",
+      "floor": "Floor 09",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Lift1_Door_L",
+      "floor": "Floor 10",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Lift1_Door_R",
+      "floor": "Floor 10",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Lift2_Door_L",
+      "floor": "Floor 10",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "F10_Lift2_Door_R",
+      "floor": "Floor 10",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Lift1_Door_L",
+      "floor": "Ground",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Lift1_Door_R",
+      "floor": "Ground",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Lift2_Door_L",
+      "floor": "Ground",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "GF_Lift2_Door_R",
+      "floor": "Ground",
+      "category": "LIFT_LANDING",
+      "has_hinge_extras": false,
+      "collision": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "ENT_Slide_Door_E",
+      "floor": "Ground",
+      "category": "MAIN_ENTRANCE_SLIDING",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_LEAF",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "id": "ENT_Slide_Door_W",
+      "floor": "Ground",
+      "category": "MAIN_ENTRANCE_SLIDING",
+      "has_hinge_extras": true,
+      "collision": "MOVING_KINEMATIC_LEAF",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    }
+  ]
+}

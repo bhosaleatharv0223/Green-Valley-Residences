@@ -1,0 +1,41 @@
+================================================================================
+LIFT VERTICAL ALIGNMENT REPORT - GREEN VALLEY RESIDENCES
+================================================================================
+System Configuration : 2 Side-by-Side Passenger Lifts (Lift 1 West, Lift 2 East)
+Opening / Door Access: North side facing Common Passage (6'-0" wide continuous gallery)
+
+1. SHAFT COORDINATES (VERIFIED IDENTICAL ACROSS FLOOR_01 .. FLOOR_10 + ROOF)
+--------------------------------------------------------------------------------
+- Combined Shaft Outer Envelope : X = [-6.1722, -0.6096] m, Y = [-0.2069, +2.0791] m
+- Lift 1 Clear Interior Shaft   : X = [-5.9436, -3.5052] m (2.4384 m = 8'-0"),
+                                  Y = [+0.0217, +1.8505] m (1.8288 m = 6'-0")
+- Central Shaft Divider Wall    : X = [-3.5052, -3.2766] m (0.2286 m = 9")
+- Lift 2 Clear Interior Shaft   : X = [-3.2766, -0.8382] m (2.4384 m = 8'-0"),
+                                  Y = [+0.0217, +1.8505] m (1.8288 m = 6'-0")
+- Landing Door Width            : 1.2192 m clear door opening centered on each lift,
+                                  flush with Common Passage South face (Y = +1.8505..+2.0791 m).
+- Max Horizontal XY Error (F01..F10) : 0.000000 m.
+
+2. VERTICAL SHAFT CONTINUITY & OVERRUN VERIFICATION
+--------------------------------------------------------------------------------
+- Stationary Lift Cab Placement : Present ONLY on FLOOR_01 (12 *_Cab_* objects at F01).
+                                  FLOOR_02..FLOOR_10 contain 0 *_Cab_* objects.
+- Roof Slab Collar              : ROOF_Lift_Collar_W/Mid/E/S/N span Z = 35.4330..35.6616 m
+                                  around clear shaft openings (leaving both shafts open).
+- Machine Room / Overrun        : Z = 35.6616..39.6500 m (slab top 39.8800 m, coping 39.9600 m),
+                                  with East inspection door and ventilation louver frame.
+- Vertical Raycast Proof (depsgraph scene.ray_cast along shaft centers from Z = 3.70 m upward):
+  * Lift 1 Center (-4.7244, 0.9361) : First hit above F01 cab is ROOF_Lift_Overrun_Roof@39.6500 m.
+  * Lift 2 Center (-2.0574, 0.9361) : First hit above F01 cab is ROOF_Lift_Overrun_Roof@39.6500 m.
+  * Result: 0 obstructions inside upper shafts F02..F10 and Terrace Roof slab level.
+
+3. GROUND FLOOR COORDINATION CONFLICT (DOCUMENTED, UNMODIFIED)
+--------------------------------------------------------------------------------
+- Untouched Ground Floor (10_LIFTS_AND_STAIRCASES) has central lifts at:
+  * LIFT_Door_West_F00: X = [-1.625, -0.475] m, Y = [1.210, 1.290] m
+  * LIFT_Door_East_F00: X = [+0.475, +1.625] m, Y = [1.210, 1.290] m
+- Upper tower (F01..F10) dual lifts are shifted West at X = [-6.1722, -0.6096] m, Y = [-0.2069, +2.0791] m
+  with GF lobby slab/ceiling at Z = 0.23..0.28 m and 3.28..3.54 m beneath F01..F10 Lift 1 & 2 centers.
+- Per preservation rules, Ground Floor was NOT altered; architectural/structural GF core tie-in is required
+  before construction.
+================================================================================

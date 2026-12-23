@@ -1,0 +1,29 @@
+{
+  "total_removed": 386,
+  "remaining_door_leaves": 0,
+  "by_category": {
+    "MAIN_ENTRANCE_DOOR": 33,
+    "LIFT_LANDING_DOOR": 44,
+    "LIFT_CAB_DOOR": 4,
+    "INTERNAL_ROOM_DOOR": 220,
+    "APARTMENT_ENTRANCE": 60,
+    "STAIRCASE_DOOR": 24,
+    "SERVICE_ROOM_DOOR": 1
+  },
+  "by_floor": {
+    "Ground": 39,
+    "Floor 01": 34,
+    "Floor 02": 34,
+    "Floor 03": 34,
+    "Floor 04": 34,
+    "Floor 05": 34,
+    "Floor 06": 34,
+    "Floor 07": 34,
+    "Floor 08": 34,
+    "Floor 09": 34,
+    "Floor 10": 34,
+    "Lift/Shared": 4,
+    "Roof": 3
+  },
+  "saved_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_ALL_DOORS_REMOVED.blend"
+}

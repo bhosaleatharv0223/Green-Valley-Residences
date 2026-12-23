@@ -1,0 +1,55 @@
+================================================================================
+GREEN VALLEY RESIDENCES — FLOOR 01 DIMENSION REPORT (ACTUAL BLENDER GEOMETRY)
+================================================================================
+Source File       : C:\Users\PC\Downloads\antigravity-blender-mcp-main\GREEN_VALLEY_RESIDENCES\01_BLEND_FILES\GREEN_VALLEY_RESIDENCES_FLOOR_01_TWO_LIFTS_FINAL.blend
+Blender Version   : 5.3.0
+Unit System       : METRIC (displayed in Feet/Inches & Metres)
+
+1. VERIFIED OVERALL BUILDING ENVELOPE (MEASURED FROM BLENDER MESHES)
+   Overall Width (X)                : 31.0896 m (102.00 ft / 102'-0")
+   Main Depth excl. Balconies (Y)   : 20.9550 m (68.75 ft / 68'-9")
+   Overall Depth incl. Balconies    : 24.0030 m (78.75 ft / 78'-9")
+   Floor 01 Slab Soffit -> FFL      : 3.4290 m -> 3.6576 m (11'-3" -> 12'-0", 9" = 0.2286 m thick)
+   Wall Clear Height (FFL -> F02)   : 2.9718 m (9'-9"; Wall top = 6.6294 m)
+   Staircase Flight 2 Top Elevation : 6.8580 m (22'-6", Floor 02 FFL; Handrail top = 7.7975 m)
+   External/Core Wall Thickness     : 0.2286 m (9")
+   Internal Partition Thickness     : 0.1524 m (6")
+
+2. CORE, PASSAGE, DUCT & STAIRCASE VERIFICATION
+   Common Passage Clear Width (N-S) : 1.8288 m (6.00 ft / 6'-0")
+   Staircase 1 & 2 Clear Width      : 2.4384 m (8.00 ft / 8'-0")
+   LIFT 1 Clear Shaft (W x D)       : 2.4384 m x 1.8288 m (8.00 ft x 6.00 ft)
+   LIFT 2 Clear Shaft (W x D)       : 2.4384 m x 1.8288 m (8.00 ft x 6.00 ft)
+   DUCT1 Clear Shaft (W x D)   : 1.5240 m x 2.4384 m (5.00 ft x 8.00 ft)
+   DUCT2 Clear Shaft (W x D)   : 1.5240 m x 2.4384 m (5.00 ft x 8.00 ft)
+   DUCT3 Clear Shaft (W x D)   : 1.5240 m x 2.4384 m (5.00 ft x 8.00 ft)
+   DUCT4 Clear Shaft (W x D)   : 1.5240 m x 2.4384 m (5.00 ft x 8.00 ft)
+   Balcony Projection (Flats 01,03,04,06) : 1.5240 m (5'-0") x 3.0480 m (10'-0")
+
+3. APARTMENT SCHEDULE (6 TOTAL: 4 x 2 BHK + 2 x 1 BHK — APPROVED STAGE 2/3 SCHEDULE)
+   Flat 01 (2 BHK, Rear-Left)   : Master Bed 11'-9"x12'-3" (3.58x3.73m), M.Toilet 4'-9"x7'-3", Bed 2 10'-6"x12'-3" (3.20x3.73m), Living 10'-0"x12'-3", Dining 11'-0"x8'-6", C.Toil 5'-0"x7'-1", Kitchen 10'-3"x11'-7", Balcony 10'-0"x5'-0"
+   Flat 02 (1 BHK, Rear-Center) : Bedroom 10'-0"x15'-9" (3.05x4.80m), Bath 2 8'-0"x7'-6" (+2' chase), Bath 1 5'-6"x7'-3", Util 4'-0"x7'-3", Kitchen 6'-6"x9'-3", Living/Dining 17'-0"x14'-6" (5.18x4.42m)
+   Flat 03 (2 BHK, Rear-Right)  : Exact E-W mirror of Flat 01
+   Flat 04 (2 BHK, Front-Left)  : Exact N-S mirror of Flat 01
+   Flat 05 (1 BHK, Front-Center): Exact N-S mirror of Flat 02
+   Flat 06 (2 BHK, Front-Right) : Exact E-W & N-S mirror of Flat 01
+
+4. BLENDER SUBCOLLECTION OBJECT COUNTS
+   F01_SLABS              : 38 objects | Z/BBox: [-15.5448, -10.151, 3.429] .. [15.5448, 13.852, 3.6776]
+   F01_EXTERNAL_WALLS     : 144 objects | Z/BBox: [-15.5448, -8.627, 3.6576] .. [15.5448, 12.328, 6.6294]
+   F01_INTERNAL_WALLS     : 82 objects | Z/BBox: [-15.3162, -8.3984, 3.6576] .. [15.3162, 12.0994, 6.6294]
+   F01_FLAT_01_2BHK       : 8 objects | Z/BBox: [-15.3162, 3.2983, 3.6576] .. [-6.1722, 12.0994, 3.6776]
+   F01_FLAT_02_1BHK       : 6 objects | Z/BBox: [-4.191, 4.1365, 3.6576] .. [4.191, 11.3755, 3.6776]
+   F01_FLAT_03_2BHK       : 8 objects | Z/BBox: [6.1722, 3.2983, 3.6576] .. [15.3162, 12.0994, 3.6776]
+   F01_FLAT_04_2BHK       : 8 objects | Z/BBox: [-15.3162, -8.3984, 3.6576] .. [-6.1722, 0.4027, 3.6776]
+   F01_FLAT_05_1BHK       : 6 objects | Z/BBox: [-4.191, -7.6745, 3.6576] .. [4.191, -0.4355, 3.6776]
+   F01_FLAT_06_2BHK       : 8 objects | Z/BBox: [6.1722, -8.3984, 3.6576] .. [15.3162, 0.4027, 3.6776]
+   F01_DUCTS              : 16 objects | Z/BBox: [-6.1722, -8.3984, 3.6576] .. [6.1722, 12.0994, 6.6294]
+   F01_LIFT_01            : 17 objects | Z/BBox: [-6.1722, -0.2069, 3.5776] .. [-3.2766, 2.0943, 6.6294]
+   F01_LIFT_02            : 16 objects | Z/BBox: [-3.2766, -0.2069, 3.5776] .. [-0.6096, 2.0943, 6.6294]
+   F01_STAIRCASE_01       : 37 objects | Z/BBox: [-14.0208, 0.6313, 3.429] .. [-7.8486, 3.0697, 7.7975]
+   F01_STAIRCASE_02       : 37 objects | Z/BBox: [7.8486, 0.6313, 3.429] .. [14.0208, 3.0697, 7.7975]
+   F01_DOORS              : 120 objects | Z/BBox: [-14.2453, -6.6036, 3.6576] .. [14.2453, 10.3046, 5.8076]
+   F01_WINDOWS            : 204 objects | Z/BBox: [-15.4976, -8.5798, 3.6776] .. [15.4976, 12.2808, 5.9576]
+   F01_BALCONIES          : 48 objects | Z/BBox: [-13.396, -10.1358, 3.6576] .. [13.396, 13.8368, 4.8276]
+   F01_FURNITURE          : 76 objects | Z/BBox: [-15.2142, -8.3041, 3.6776] .. [15.2142, 12.0051, 5.8276]

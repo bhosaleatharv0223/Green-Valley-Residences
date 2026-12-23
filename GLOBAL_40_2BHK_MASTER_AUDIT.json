@@ -1,0 +1,32 @@
+{
+  "total_2bhk_identified": 40,
+  "total_2bhk_updated": 40,
+  "floors_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "halls_and_kitchens_updated": 40,
+  "total_bedrooms_verified": 80,
+  "master_bedrooms": 40,
+  "second_bedrooms": 40,
+  "closed_bed2_walls": 40,
+  "tv_65in_units": 40,
+  "compact_hall_sofas": 40,
+  "removed_bed2_door_objs": 156,
+  "removed_mbed_door_leaves": 39,
+  "removed_old_55tv_objs": 234,
+  "cloned_flr_objects": 1053,
+  "remaining_bed2_door_frames": 0,
+  "remaining_old_55tv": 0,
+  "one_bhk_objects_intact": 240,
+  "one_bhk_modified": 0,
+  "failed_flats": []
+}

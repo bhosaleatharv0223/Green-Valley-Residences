@@ -1,0 +1,531 @@
+{
+  "source_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_NO_OLD_ATRIUM_BALCONY.blend",
+  "backup_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_BEFORE_1BHK_HALL_WR_REMOVAL_BACKUP.blend",
+  "output_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_ALL_1BHK_HALL_WASHROOMS_REMOVED.blend",
+  "total_1bhk_found": 20,
+  "total_affected": 20,
+  "total_corrected": 20,
+  "total_without_private_bathroom": 0,
+  "total_objects_removed": 200,
+  "two_bhk_modified": 0,
+  "units": [
+    {
+      "unit": "F01_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F01_Door_F02_Bath1_FrmL",
+        "F01_Door_F02_Bath1_FrmR",
+        "F01_Door_F02_Bath1_FrmT",
+        "F01_Int_F02_Bath1_E",
+        "F01_Int_F02_Bath1_S_Lint2",
+        "F01_Int_F02_Bath1_S_W1",
+        "F01_Int_F02_Bath1_S_W3",
+        "F01_Flat02_Bath1_Basin",
+        "F01_Flat02_Bath1_WC",
+        "F01_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F01_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F01_Flat02_1BHK_Skirt_Bath1Ext",
+        "F01_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F01_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F01_Door_F05_Bath1_FrmL",
+        "F01_Door_F05_Bath1_FrmR",
+        "F01_Door_F05_Bath1_FrmT",
+        "F01_Int_F05_Bath1_E",
+        "F01_Int_F05_Bath1_N_Lint2",
+        "F01_Int_F05_Bath1_N_W1",
+        "F01_Int_F05_Bath1_N_W3",
+        "F01_Flat05_Bath1_Basin",
+        "F01_Flat05_Bath1_WC",
+        "F01_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F01_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F01_Flat05_1BHK_Skirt_Bath1Ext",
+        "F01_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F02_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F02_Door_F02_Bath1_FrmL",
+        "F02_Door_F02_Bath1_FrmR",
+        "F02_Door_F02_Bath1_FrmT",
+        "F02_Int_F02_Bath1_E",
+        "F02_Int_F02_Bath1_S_Lint2",
+        "F02_Int_F02_Bath1_S_W1",
+        "F02_Int_F02_Bath1_S_W3",
+        "F02_Flat02_Bath1_Basin",
+        "F02_Flat02_Bath1_WC",
+        "F02_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F02_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F02_Flat02_1BHK_Skirt_Bath1Ext",
+        "F02_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F02_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F02_Door_F05_Bath1_FrmL",
+        "F02_Door_F05_Bath1_FrmR",
+        "F02_Door_F05_Bath1_FrmT",
+        "F02_Int_F05_Bath1_E",
+        "F02_Int_F05_Bath1_N_Lint2",
+        "F02_Int_F05_Bath1_N_W1",
+        "F02_Int_F05_Bath1_N_W3",
+        "F02_Flat05_Bath1_Basin",
+        "F02_Flat05_Bath1_WC",
+        "F02_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F02_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F02_Flat05_1BHK_Skirt_Bath1Ext",
+        "F02_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F03_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F03_Door_F02_Bath1_FrmL",
+        "F03_Door_F02_Bath1_FrmR",
+        "F03_Door_F02_Bath1_FrmT",
+        "F03_Int_F02_Bath1_E",
+        "F03_Int_F02_Bath1_S_Lint2",
+        "F03_Int_F02_Bath1_S_W1",
+        "F03_Int_F02_Bath1_S_W3",
+        "F03_Flat02_Bath1_Basin",
+        "F03_Flat02_Bath1_WC",
+        "F03_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F03_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F03_Flat02_1BHK_Skirt_Bath1Ext",
+        "F03_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F03_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F03_Door_F05_Bath1_FrmL",
+        "F03_Door_F05_Bath1_FrmR",
+        "F03_Door_F05_Bath1_FrmT",
+        "F03_Int_F05_Bath1_E",
+        "F03_Int_F05_Bath1_N_Lint2",
+        "F03_Int_F05_Bath1_N_W1",
+        "F03_Int_F05_Bath1_N_W3",
+        "F03_Flat05_Bath1_Basin",
+        "F03_Flat05_Bath1_WC",
+        "F03_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F03_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F03_Flat05_1BHK_Skirt_Bath1Ext",
+        "F03_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F04_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F04_Door_F02_Bath1_FrmL",
+        "F04_Door_F02_Bath1_FrmR",
+        "F04_Door_F02_Bath1_FrmT",
+        "F04_Int_F02_Bath1_E",
+        "F04_Int_F02_Bath1_S_Lint2",
+        "F04_Int_F02_Bath1_S_W1",
+        "F04_Int_F02_Bath1_S_W3",
+        "F04_Flat02_Bath1_Basin",
+        "F04_Flat02_Bath1_WC",
+        "F04_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F04_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F04_Flat02_1BHK_Skirt_Bath1Ext",
+        "F04_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F04_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F04_Door_F05_Bath1_FrmL",
+        "F04_Door_F05_Bath1_FrmR",
+        "F04_Door_F05_Bath1_FrmT",
+        "F04_Int_F05_Bath1_E",
+        "F04_Int_F05_Bath1_N_Lint2",
+        "F04_Int_F05_Bath1_N_W1",
+        "F04_Int_F05_Bath1_N_W3",
+        "F04_Flat05_Bath1_Basin",
+        "F04_Flat05_Bath1_WC",
+        "F04_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F04_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F04_Flat05_1BHK_Skirt_Bath1Ext",
+        "F04_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F05_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F05_Door_F02_Bath1_FrmL",
+        "F05_Door_F02_Bath1_FrmR",
+        "F05_Door_F02_Bath1_FrmT",
+        "F05_Int_F02_Bath1_E",
+        "F05_Int_F02_Bath1_S_Lint2",
+        "F05_Int_F02_Bath1_S_W1",
+        "F05_Int_F02_Bath1_S_W3",
+        "F05_Flat02_Bath1_Basin",
+        "F05_Flat02_Bath1_WC",
+        "F05_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F05_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F05_Flat02_1BHK_Skirt_Bath1Ext",
+        "F05_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F05_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F05_Door_F05_Bath1_FrmL",
+        "F05_Door_F05_Bath1_FrmR",
+        "F05_Door_F05_Bath1_FrmT",
+        "F05_Int_F05_Bath1_E",
+        "F05_Int_F05_Bath1_N_Lint2",
+        "F05_Int_F05_Bath1_N_W1",
+        "F05_Int_F05_Bath1_N_W3",
+        "F05_Flat05_Bath1_Basin",
+        "F05_Flat05_Bath1_WC",
+        "F05_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F05_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F05_Flat05_1BHK_Skirt_Bath1Ext",
+        "F05_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F06_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F06_Door_F02_Bath1_FrmL",
+        "F06_Door_F02_Bath1_FrmR",
+        "F06_Door_F02_Bath1_FrmT",
+        "F06_Int_F02_Bath1_E",
+        "F06_Int_F02_Bath1_S_Lint2",
+        "F06_Int_F02_Bath1_S_W1",
+        "F06_Int_F02_Bath1_S_W3",
+        "F06_Flat02_Bath1_Basin",
+        "F06_Flat02_Bath1_WC",
+        "F06_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F06_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F06_Flat02_1BHK_Skirt_Bath1Ext",
+        "F06_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F06_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F06_Door_F05_Bath1_FrmL",
+        "F06_Door_F05_Bath1_FrmR",
+        "F06_Door_F05_Bath1_FrmT",
+        "F06_Int_F05_Bath1_E",
+        "F06_Int_F05_Bath1_N_Lint2",
+        "F06_Int_F05_Bath1_N_W1",
+        "F06_Int_F05_Bath1_N_W3",
+        "F06_Flat05_Bath1_Basin",
+        "F06_Flat05_Bath1_WC",
+        "F06_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F06_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F06_Flat05_1BHK_Skirt_Bath1Ext",
+        "F06_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F07_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F07_Door_F02_Bath1_FrmL",
+        "F07_Door_F02_Bath1_FrmR",
+        "F07_Door_F02_Bath1_FrmT",
+        "F07_Int_F02_Bath1_E",
+        "F07_Int_F02_Bath1_S_Lint2",
+        "F07_Int_F02_Bath1_S_W1",
+        "F07_Int_F02_Bath1_S_W3",
+        "F07_Flat02_Bath1_Basin",
+        "F07_Flat02_Bath1_WC",
+        "F07_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F07_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F07_Flat02_1BHK_Skirt_Bath1Ext",
+        "F07_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F07_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F07_Door_F05_Bath1_FrmL",
+        "F07_Door_F05_Bath1_FrmR",
+        "F07_Door_F05_Bath1_FrmT",
+        "F07_Int_F05_Bath1_E",
+        "F07_Int_F05_Bath1_N_Lint2",
+        "F07_Int_F05_Bath1_N_W1",
+        "F07_Int_F05_Bath1_N_W3",
+        "F07_Flat05_Bath1_Basin",
+        "F07_Flat05_Bath1_WC",
+        "F07_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F07_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F07_Flat05_1BHK_Skirt_Bath1Ext",
+        "F07_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F08_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F08_Door_F02_Bath1_FrmL",
+        "F08_Door_F02_Bath1_FrmR",
+        "F08_Door_F02_Bath1_FrmT",
+        "F08_Int_F02_Bath1_E",
+        "F08_Int_F02_Bath1_S_Lint2",
+        "F08_Int_F02_Bath1_S_W1",
+        "F08_Int_F02_Bath1_S_W3",
+        "F08_Flat02_Bath1_Basin",
+        "F08_Flat02_Bath1_WC",
+        "F08_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F08_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F08_Flat02_1BHK_Skirt_Bath1Ext",
+        "F08_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F08_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F08_Door_F05_Bath1_FrmL",
+        "F08_Door_F05_Bath1_FrmR",
+        "F08_Door_F05_Bath1_FrmT",
+        "F08_Int_F05_Bath1_E",
+        "F08_Int_F05_Bath1_N_Lint2",
+        "F08_Int_F05_Bath1_N_W1",
+        "F08_Int_F05_Bath1_N_W3",
+        "F08_Flat05_Bath1_Basin",
+        "F08_Flat05_Bath1_WC",
+        "F08_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F08_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F08_Flat05_1BHK_Skirt_Bath1Ext",
+        "F08_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F09_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F09_Door_F02_Bath1_FrmL",
+        "F09_Door_F02_Bath1_FrmR",
+        "F09_Door_F02_Bath1_FrmT",
+        "F09_Int_F02_Bath1_E",
+        "F09_Int_F02_Bath1_S_Lint2",
+        "F09_Int_F02_Bath1_S_W1",
+        "F09_Int_F02_Bath1_S_W3",
+        "F09_Flat02_Bath1_Basin",
+        "F09_Flat02_Bath1_WC",
+        "F09_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F09_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F09_Flat02_1BHK_Skirt_Bath1Ext",
+        "F09_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F09_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F09_Door_F05_Bath1_FrmL",
+        "F09_Door_F05_Bath1_FrmR",
+        "F09_Door_F05_Bath1_FrmT",
+        "F09_Int_F05_Bath1_E",
+        "F09_Int_F05_Bath1_N_Lint2",
+        "F09_Int_F05_Bath1_N_W1",
+        "F09_Int_F05_Bath1_N_W3",
+        "F09_Flat05_Bath1_Basin",
+        "F09_Flat05_Bath1_WC",
+        "F09_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [],
+      "rebuilt_floor_patch": "F09_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F09_Flat05_1BHK_Skirt_Bath1Ext",
+        "F09_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F10_Flat02",
+      "type": "1BHK North-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F10_Door_F02_Bath1_FrmL",
+        "F10_Door_F02_Bath1_FrmR",
+        "F10_Door_F02_Bath1_FrmT",
+        "F10_Int_F02_Bath1_E",
+        "F10_Int_F02_Bath1_S_Lint2",
+        "F10_Int_F02_Bath1_S_W1",
+        "F10_Int_F02_Bath1_S_W3",
+        "F10_Flat02_Bath1_Basin",
+        "F10_Flat02_Bath1_WC",
+        "F10_F02_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [
+        "F01_Door_F02_Bath1_FrmL_Mesh",
+        "F01_Door_F02_Bath1_FrmR_Mesh",
+        "F01_Door_F02_Bath1_FrmT_Mesh",
+        "F01_Int_F02_Bath1_E_Mesh",
+        "F01_Int_F02_Bath1_S_Lint2_Mesh",
+        "F01_Int_F02_Bath1_S_W1_Mesh",
+        "F01_Int_F02_Bath1_S_W3_Mesh",
+        "F01_F02_Tile_Bath1_Mesh"
+      ],
+      "rebuilt_floor_patch": "F10_Flat02_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F10_Flat02_1BHK_Skirt_Bath1Ext",
+        "F10_Flat02_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    },
+    {
+      "unit": "F10_Flat05",
+      "type": "1BHK South-Centre",
+      "removed_count": 10,
+      "removed_objects": [
+        "F10_Door_F05_Bath1_FrmL",
+        "F10_Door_F05_Bath1_FrmR",
+        "F10_Door_F05_Bath1_FrmT",
+        "F10_Int_F05_Bath1_E",
+        "F10_Int_F05_Bath1_N_Lint2",
+        "F10_Int_F05_Bath1_N_W1",
+        "F10_Int_F05_Bath1_N_W3",
+        "F10_Flat05_Bath1_Basin",
+        "F10_Flat05_Bath1_WC",
+        "F10_F05_Tile_Bath1"
+      ],
+      "removed_orphan_meshes": [
+        "F01_Door_F05_Bath1_FrmL_Mesh",
+        "F01_Door_F05_Bath1_FrmR_Mesh",
+        "F01_Door_F05_Bath1_FrmT_Mesh",
+        "F01_Int_F05_Bath1_E_Mesh",
+        "F01_Int_F05_Bath1_N_Lint2_Mesh",
+        "F01_Int_F05_Bath1_N_W1_Mesh",
+        "F01_Int_F05_Bath1_N_W3_Mesh",
+        "F01_F05_Tile_Bath1_Mesh"
+      ],
+      "rebuilt_floor_patch": "F10_Flat05_1BHK_HallFloor_Bath1Patch",
+      "rebuilt_skirting": [
+        "F10_Flat05_1BHK_Skirt_Bath1Ext",
+        "F10_Flat05_1BHK_Skirt_Bath1W"
+      ],
+      "private_bath2_preserved": true,
+      "status": "CORRECTED"
+    }
+  ]
+}

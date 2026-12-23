@@ -1,0 +1,219 @@
+{
+  "source_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_ALL_60_FLATS_COMPLETE.blend",
+  "backup_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_BEFORE_ATRIUM_RAIL_REMOVAL_BACKUP.blend",
+  "output_blend": "C:\\Users\\PC\\Downloads\\antigravity-blender-mcp-main\\GREEN_VALLEY_RESIDENCES\\01_BLEND_FILES\\GREEN_VALLEY_RESIDENCES_NO_OLD_ATRIUM_BALCONY.blend",
+  "removed_objects": [
+    {
+      "name": "ATRIUM_Mezz_Glass_E",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          2.125,
+          -7.55,
+          3.655
+        ],
+        "max": [
+          2.155,
+          -4.15,
+          4.705
+        ]
+      }
+    },
+    {
+      "name": "ATRIUM_Mezz_Glass_W",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          -2.155,
+          -7.55,
+          3.655
+        ],
+        "max": [
+          -2.125,
+          -4.15,
+          4.705
+        ]
+      }
+    },
+    {
+      "name": "ATRIUM_Mezz_N_Glass",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          -2.12,
+          -4.165,
+          3.655
+        ],
+        "max": [
+          2.12,
+          -4.135,
+          4.705
+        ]
+      }
+    },
+    {
+      "name": "ATRIUM_Mezz_N_Rail",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          -2.14,
+          -4.18,
+          4.695
+        ],
+        "max": [
+          2.14,
+          -4.12,
+          4.745
+        ]
+      }
+    },
+    {
+      "name": "ATRIUM_Mezz_Rail_E",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          2.11,
+          -7.55,
+          4.695
+        ],
+        "max": [
+          2.17,
+          -4.15,
+          4.745
+        ]
+      }
+    },
+    {
+      "name": "ATRIUM_Mezz_Rail_W",
+      "collections": [
+        "LOBBY_ATRIUM"
+      ],
+      "bbox": {
+        "min": [
+          -2.17,
+          -7.55,
+          4.695
+        ],
+        "max": [
+          -2.11,
+          -4.15,
+          4.745
+        ]
+      }
+    }
+  ],
+  "removed_orphan_meshes": [
+    "ATRIUM_Mezz_Glass_E_Mesh",
+    "ATRIUM_Mezz_Glass_W_Mesh",
+    "ATRIUM_Mezz_N_Glass_Mesh",
+    "ATRIUM_Mezz_N_Rail_Mesh",
+    "ATRIUM_Mezz_Rail_E_Mesh",
+    "ATRIUM_Mezz_Rail_W_Mesh"
+  ],
+  "per_floor_audit": [
+    {
+      "floor": 1,
+      "apartment": "F01_Flat05 (1BHK South-Centre)",
+      "z_elevation": 3.6776,
+      "had_old_atrium_mezz_railing": true,
+      "removed_objects_count": 6,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 2,
+      "apartment": "F02_Flat05 (1BHK South-Centre)",
+      "z_elevation": 6.878,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 3,
+      "apartment": "F03_Flat05 (1BHK South-Centre)",
+      "z_elevation": 10.0784,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 4,
+      "apartment": "F04_Flat05 (1BHK South-Centre)",
+      "z_elevation": 13.2788,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 5,
+      "apartment": "F05_Flat05 (1BHK South-Centre)",
+      "z_elevation": 16.4792,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 6,
+      "apartment": "F06_Flat05 (1BHK South-Centre)",
+      "z_elevation": 19.6796,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 7,
+      "apartment": "F07_Flat05 (1BHK South-Centre)",
+      "z_elevation": 22.88,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 8,
+      "apartment": "F08_Flat05 (1BHK South-Centre)",
+      "z_elevation": 26.0804,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 9,
+      "apartment": "F09_Flat05 (1BHK South-Centre)",
+      "z_elevation": 29.2808,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    },
+    {
+      "floor": 10,
+      "apartment": "F10_Flat05 (1BHK South-Centre)",
+      "z_elevation": 32.4812,
+      "had_old_atrium_mezz_railing": false,
+      "removed_objects_count": 0,
+      "remaining_intrusions": [],
+      "status": "CLEAN"
+    }
+  ],
+  "preserved_2bhk_balconies": 40,
+  "preserved_1bhk_bedroom_balconies": 20,
+  "structural_modifications": 0,
+  "note": "Only the 6 non-structural legacy ATRIUM_Mezz_* glass panels and bronze rails protruding through Floor 1 Flat 05 were deleted. Floors 02-10 Flat 05 were audited and confirmed free of any old mezzanine/balcony intrusion. All 40 2BHK balconies, 20 approved 1BHK bedroom balconies, slabs, walls, columns, lifts, staircases, and common passages were preserved untouched."
+}

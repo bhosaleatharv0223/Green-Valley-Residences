@@ -1,0 +1,2717 @@
+{
+  "summary": {
+    "total_doors_detected": 137,
+    "apartment_entrance_doors": 60,
+    "staircase_access_doors": 24,
+    "lift_landing_door_leaves": 44,
+    "main_entrance_sliding_leaves": 2,
+    "other_common_access": 7,
+    "blocked_open_doorways": 0
+  },
+  "blocked_details": [],
+  "doors": [
+    {
+      "door_id": "F01_Flat01_Door",
+      "blender_name": "F01_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 1,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        4.713
+      ],
+      "center_three": [
+        -6.873,
+        4.713,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Flat02_Door",
+      "blender_name": "F01_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 2,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        4.713
+      ],
+      "center_three": [
+        0.35,
+        4.713,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Flat03_Door",
+      "blender_name": "F01_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 3,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        4.713
+      ],
+      "center_three": [
+        6.873,
+        4.713,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Flat04_Door",
+      "blender_name": "F01_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 4,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        4.713
+      ],
+      "center_three": [
+        -6.873,
+        4.713,
+        0.321
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 270.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Flat05_Door",
+      "blender_name": "F01_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 5,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        4.713
+      ],
+      "center_three": [
+        0.32,
+        4.713,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Flat06_Door",
+      "blender_name": "F01_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 1,
+      "flat_number": 6,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        4.713
+      ],
+      "center_three": [
+        6.873,
+        4.713,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat07_Door",
+      "blender_name": "F02_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 7,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        7.913
+      ],
+      "center_three": [
+        -6.873,
+        7.913,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat08_Door",
+      "blender_name": "F02_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 8,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        7.913
+      ],
+      "center_three": [
+        0.35,
+        7.913,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat09_Door",
+      "blender_name": "F02_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 9,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        7.913
+      ],
+      "center_three": [
+        6.873,
+        7.913,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat10_Door",
+      "blender_name": "F02_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 10,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        7.913
+      ],
+      "center_three": [
+        -6.873,
+        7.913,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat11_Door",
+      "blender_name": "F02_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 11,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        7.913
+      ],
+      "center_three": [
+        0.32,
+        7.913,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Flat12_Door",
+      "blender_name": "F02_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 2,
+      "flat_number": 12,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        7.913
+      ],
+      "center_three": [
+        6.873,
+        7.913,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat13_Door",
+      "blender_name": "F03_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 13,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        11.113
+      ],
+      "center_three": [
+        -6.873,
+        11.113,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat14_Door",
+      "blender_name": "F03_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 14,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        11.113
+      ],
+      "center_three": [
+        0.35,
+        11.113,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat15_Door",
+      "blender_name": "F03_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 15,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        11.113
+      ],
+      "center_three": [
+        6.873,
+        11.113,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat16_Door",
+      "blender_name": "F03_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 16,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        11.113
+      ],
+      "center_three": [
+        -6.873,
+        11.113,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat17_Door",
+      "blender_name": "F03_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 17,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        11.113
+      ],
+      "center_three": [
+        0.32,
+        11.113,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Flat18_Door",
+      "blender_name": "F03_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 3,
+      "flat_number": 18,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        11.113
+      ],
+      "center_three": [
+        6.873,
+        11.113,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat19_Door",
+      "blender_name": "F04_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 19,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        14.314
+      ],
+      "center_three": [
+        -6.873,
+        14.314,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat20_Door",
+      "blender_name": "F04_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 20,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        14.314
+      ],
+      "center_three": [
+        0.35,
+        14.314,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat21_Door",
+      "blender_name": "F04_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 21,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        14.314
+      ],
+      "center_three": [
+        6.873,
+        14.314,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat22_Door",
+      "blender_name": "F04_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 22,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        14.314
+      ],
+      "center_three": [
+        -6.873,
+        14.314,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat23_Door",
+      "blender_name": "F04_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 23,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        14.314
+      ],
+      "center_three": [
+        0.32,
+        14.314,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Flat24_Door",
+      "blender_name": "F04_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 4,
+      "flat_number": 24,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        14.314
+      ],
+      "center_three": [
+        6.873,
+        14.314,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat25_Door",
+      "blender_name": "F05_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 25,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        17.514
+      ],
+      "center_three": [
+        -6.873,
+        17.514,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat26_Door",
+      "blender_name": "F05_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 26,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        17.514
+      ],
+      "center_three": [
+        0.35,
+        17.514,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat27_Door",
+      "blender_name": "F05_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 27,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        17.514
+      ],
+      "center_three": [
+        6.873,
+        17.514,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat28_Door",
+      "blender_name": "F05_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 28,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        17.514
+      ],
+      "center_three": [
+        -6.873,
+        17.514,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat29_Door",
+      "blender_name": "F05_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 29,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        17.514
+      ],
+      "center_three": [
+        0.32,
+        17.514,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Flat30_Door",
+      "blender_name": "F05_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 5,
+      "flat_number": 30,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        17.514
+      ],
+      "center_three": [
+        6.873,
+        17.514,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat31_Door",
+      "blender_name": "F06_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 31,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        20.715
+      ],
+      "center_three": [
+        -6.873,
+        20.715,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat32_Door",
+      "blender_name": "F06_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 32,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        20.715
+      ],
+      "center_three": [
+        0.35,
+        20.715,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat33_Door",
+      "blender_name": "F06_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 33,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        20.715
+      ],
+      "center_three": [
+        6.873,
+        20.715,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat34_Door",
+      "blender_name": "F06_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 34,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        20.715
+      ],
+      "center_three": [
+        -6.873,
+        20.715,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat35_Door",
+      "blender_name": "F06_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 35,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        20.715
+      ],
+      "center_three": [
+        0.32,
+        20.715,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Flat36_Door",
+      "blender_name": "F06_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 6,
+      "flat_number": 36,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        20.715
+      ],
+      "center_three": [
+        6.873,
+        20.715,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat37_Door",
+      "blender_name": "F07_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 37,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        23.915
+      ],
+      "center_three": [
+        -6.873,
+        23.915,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat38_Door",
+      "blender_name": "F07_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 38,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        23.915
+      ],
+      "center_three": [
+        0.35,
+        23.915,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat39_Door",
+      "blender_name": "F07_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 39,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        23.915
+      ],
+      "center_three": [
+        6.873,
+        23.915,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat40_Door",
+      "blender_name": "F07_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 40,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        23.915
+      ],
+      "center_three": [
+        -6.873,
+        23.915,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat41_Door",
+      "blender_name": "F07_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 41,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        23.915
+      ],
+      "center_three": [
+        0.32,
+        23.915,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Flat42_Door",
+      "blender_name": "F07_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 7,
+      "flat_number": 42,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        23.915
+      ],
+      "center_three": [
+        6.873,
+        23.915,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat43_Door",
+      "blender_name": "F08_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 43,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        27.115
+      ],
+      "center_three": [
+        -6.873,
+        27.115,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat44_Door",
+      "blender_name": "F08_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 44,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        27.115
+      ],
+      "center_three": [
+        0.35,
+        27.115,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat45_Door",
+      "blender_name": "F08_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 45,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        27.115
+      ],
+      "center_three": [
+        6.873,
+        27.115,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat46_Door",
+      "blender_name": "F08_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 46,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        27.115
+      ],
+      "center_three": [
+        -6.873,
+        27.115,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat47_Door",
+      "blender_name": "F08_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 47,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        27.115
+      ],
+      "center_three": [
+        0.32,
+        27.115,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Flat48_Door",
+      "blender_name": "F08_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 8,
+      "flat_number": 48,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        27.115
+      ],
+      "center_three": [
+        6.873,
+        27.115,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat49_Door",
+      "blender_name": "F09_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 49,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        30.316
+      ],
+      "center_three": [
+        -6.873,
+        30.316,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat50_Door",
+      "blender_name": "F09_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 50,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        30.316
+      ],
+      "center_three": [
+        0.35,
+        30.316,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat51_Door",
+      "blender_name": "F09_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 51,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        30.316
+      ],
+      "center_three": [
+        6.873,
+        30.316,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat52_Door",
+      "blender_name": "F09_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 52,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        30.316
+      ],
+      "center_three": [
+        -6.873,
+        30.316,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat53_Door",
+      "blender_name": "F09_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 53,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        30.316
+      ],
+      "center_three": [
+        0.32,
+        30.316,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Flat54_Door",
+      "blender_name": "F09_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 9,
+      "flat_number": 54,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        30.316
+      ],
+      "center_three": [
+        6.873,
+        30.316,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat55_Door",
+      "blender_name": "F10_Door_Flat01_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 55,
+      "hinge_blender": [
+        -6.443,
+        4.022,
+        33.516
+      ],
+      "center_three": [
+        -6.873,
+        33.516,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat56_Door",
+      "blender_name": "F10_Door_Flat02_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 56,
+      "hinge_blender": [
+        0.78,
+        4.022,
+        33.516
+      ],
+      "center_three": [
+        0.35,
+        33.516,
+        -4.022
+      ],
+      "closed_deg": 180.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat57_Door",
+      "blender_name": "F10_Door_Flat03_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 57,
+      "hinge_blender": [
+        6.443,
+        4.022,
+        33.516
+      ],
+      "center_three": [
+        6.873,
+        33.516,
+        -4.022
+      ],
+      "closed_deg": 0.0,
+      "open_deg": 90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat58_Door",
+      "blender_name": "F10_Door_Flat04_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 58,
+      "hinge_blender": [
+        -6.443,
+        -0.321,
+        33.516
+      ],
+      "center_three": [
+        -6.873,
+        33.516,
+        0.321
+      ],
+      "closed_deg": -180.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat59_Door",
+      "blender_name": "F10_Door_Flat05_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 59,
+      "hinge_blender": [
+        -0.11,
+        -0.093,
+        33.516
+      ],
+      "center_three": [
+        0.32,
+        33.516,
+        0.093
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Flat60_Door",
+      "blender_name": "F10_Door_Flat06_Main_Leaf",
+      "category": "APARTMENT_ENTRANCE",
+      "floor": 10,
+      "flat_number": 60,
+      "hinge_blender": [
+        6.443,
+        -0.321,
+        33.516
+      ],
+      "center_three": [
+        6.873,
+        33.516,
+        0.321
+      ],
+      "closed_deg": 0.0,
+      "open_deg": -90.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_90DEG",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Staircase01_Door",
+      "blender_name": "F01_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 1,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        4.713
+      ],
+      "center_three": [
+        -8.115,
+        4.713,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Staircase02_Door",
+      "blender_name": "F01_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 1,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        4.713
+      ],
+      "center_three": [
+        8.115,
+        4.713,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Staircase01_Door",
+      "blender_name": "F02_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 2,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        7.913
+      ],
+      "center_three": [
+        -8.115,
+        7.913,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Staircase02_Door",
+      "blender_name": "F02_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 2,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        7.913
+      ],
+      "center_three": [
+        8.115,
+        7.913,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Staircase01_Door",
+      "blender_name": "F03_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 3,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        11.113
+      ],
+      "center_three": [
+        -8.115,
+        11.113,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Staircase02_Door",
+      "blender_name": "F03_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 3,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        11.113
+      ],
+      "center_three": [
+        8.115,
+        11.113,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Staircase01_Door",
+      "blender_name": "F04_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 4,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        14.314
+      ],
+      "center_three": [
+        -8.115,
+        14.314,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Staircase02_Door",
+      "blender_name": "F04_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 4,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        14.314
+      ],
+      "center_three": [
+        8.115,
+        14.314,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Staircase01_Door",
+      "blender_name": "F05_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 5,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        17.514
+      ],
+      "center_three": [
+        -8.115,
+        17.514,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Staircase02_Door",
+      "blender_name": "F05_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 5,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        17.514
+      ],
+      "center_three": [
+        8.115,
+        17.514,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Staircase01_Door",
+      "blender_name": "F06_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 6,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        20.715
+      ],
+      "center_three": [
+        -8.115,
+        20.715,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Staircase02_Door",
+      "blender_name": "F06_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 6,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        20.715
+      ],
+      "center_three": [
+        8.115,
+        20.715,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Staircase01_Door",
+      "blender_name": "F07_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 7,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        23.915
+      ],
+      "center_three": [
+        -8.115,
+        23.915,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Staircase02_Door",
+      "blender_name": "F07_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 7,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        23.915
+      ],
+      "center_three": [
+        8.115,
+        23.915,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Staircase01_Door",
+      "blender_name": "F08_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 8,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        27.115
+      ],
+      "center_three": [
+        -8.115,
+        27.115,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Staircase02_Door",
+      "blender_name": "F08_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 8,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        27.115
+      ],
+      "center_three": [
+        8.115,
+        27.115,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Staircase01_Door",
+      "blender_name": "F09_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 9,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        30.316
+      ],
+      "center_three": [
+        -8.115,
+        30.316,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Staircase02_Door",
+      "blender_name": "F09_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 9,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        30.316
+      ],
+      "center_three": [
+        8.115,
+        30.316,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Staircase01_Door",
+      "blender_name": "F10_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 10,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        33.516
+      ],
+      "center_three": [
+        -8.115,
+        33.516,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Staircase02_Door",
+      "blender_name": "F10_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 10,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        33.516
+      ],
+      "center_three": [
+        8.115,
+        33.516,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Staircase01_Door",
+      "blender_name": "GF_Door_Stair1_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        -8.115,
+        1.36,
+        1.33
+      ],
+      "center_three": [
+        -8.115,
+        1.33,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Staircase02_Door",
+      "blender_name": "GF_Door_Stair2_Fire_Leaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        8.115,
+        1.36,
+        1.33
+      ],
+      "center_three": [
+        8.115,
+        1.33,
+        -1.81
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "ROOF_Staircase01_Door",
+      "blender_name": "ROOF_Stair1_Mumty_DoorLeaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 11,
+      "hinge_blender": [
+        -8.115,
+        1.367,
+        36.737
+      ],
+      "center_three": [
+        -8.115,
+        36.737,
+        -1.817
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 5.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "ROOF_Staircase02_Door",
+      "blender_name": "ROOF_Stair2_Mumty_DoorLeaf",
+      "category": "STAIRCASE_ACCESS",
+      "floor": 11,
+      "hinge_blender": [
+        8.115,
+        1.367,
+        36.737
+      ],
+      "center_three": [
+        8.115,
+        36.737,
+        -1.817
+      ],
+      "closed_deg": 90.0,
+      "open_deg": 175.0,
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_HINGED",
+      "collision_status": "CLEAR_WHEN_OPEN",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Lift01_Door_L",
+      "blender_name": "F01_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 1,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        4.708
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Lift01_Door_R",
+      "blender_name": "F01_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 1,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        4.708
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Lift02_Door_L",
+      "blender_name": "F01_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 1,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        4.708
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F01_Lift02_Door_R",
+      "blender_name": "F01_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 1,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        4.708
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Lift01_Door_L",
+      "blender_name": "F02_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 2,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        7.908
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Lift01_Door_R",
+      "blender_name": "F02_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 2,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        7.908
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Lift02_Door_L",
+      "blender_name": "F02_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 2,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        7.908
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F02_Lift02_Door_R",
+      "blender_name": "F02_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 2,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        7.908
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Lift01_Door_L",
+      "blender_name": "F03_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 3,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        11.108
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Lift01_Door_R",
+      "blender_name": "F03_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 3,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        11.108
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Lift02_Door_L",
+      "blender_name": "F03_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 3,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        11.108
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F03_Lift02_Door_R",
+      "blender_name": "F03_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 3,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        11.108
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Lift01_Door_L",
+      "blender_name": "F04_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 4,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        14.309
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Lift01_Door_R",
+      "blender_name": "F04_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 4,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        14.309
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Lift02_Door_L",
+      "blender_name": "F04_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 4,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        14.309
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F04_Lift02_Door_R",
+      "blender_name": "F04_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 4,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        14.309
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Lift01_Door_L",
+      "blender_name": "F05_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 5,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        17.509
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Lift01_Door_R",
+      "blender_name": "F05_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 5,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        17.509
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Lift02_Door_L",
+      "blender_name": "F05_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 5,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        17.509
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F05_Lift02_Door_R",
+      "blender_name": "F05_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 5,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        17.509
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Lift01_Door_L",
+      "blender_name": "F06_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 6,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        20.71
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Lift01_Door_R",
+      "blender_name": "F06_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 6,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        20.71
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Lift02_Door_L",
+      "blender_name": "F06_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 6,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        20.71
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F06_Lift02_Door_R",
+      "blender_name": "F06_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 6,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        20.71
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Lift01_Door_L",
+      "blender_name": "F07_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 7,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        23.91
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Lift01_Door_R",
+      "blender_name": "F07_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 7,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        23.91
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Lift02_Door_L",
+      "blender_name": "F07_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 7,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        23.91
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F07_Lift02_Door_R",
+      "blender_name": "F07_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 7,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        23.91
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Lift01_Door_L",
+      "blender_name": "F08_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 8,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        27.11
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Lift01_Door_R",
+      "blender_name": "F08_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 8,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        27.11
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Lift02_Door_L",
+      "blender_name": "F08_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 8,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        27.11
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F08_Lift02_Door_R",
+      "blender_name": "F08_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 8,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        27.11
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Lift01_Door_L",
+      "blender_name": "F09_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 9,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        30.311
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Lift01_Door_R",
+      "blender_name": "F09_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 9,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        30.311
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Lift02_Door_L",
+      "blender_name": "F09_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 9,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        30.311
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F09_Lift02_Door_R",
+      "blender_name": "F09_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 9,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        30.311
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Lift01_Door_L",
+      "blender_name": "F10_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 10,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        33.511
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Lift01_Door_R",
+      "blender_name": "F10_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 10,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        33.511
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Lift02_Door_L",
+      "blender_name": "F10_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 10,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        33.511
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "F10_Lift02_Door_R",
+      "blender_name": "F10_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 10,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        33.511
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Lift01_Door_L",
+      "blender_name": "GF_Lift1_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 0,
+      "hinge_blender": [
+        -5.005,
+        1.939,
+        1.33
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Lift01_Door_R",
+      "blender_name": "GF_Lift1_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 0,
+      "hinge_blender": [
+        -4.444,
+        1.939,
+        1.33
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Lift02_Door_L",
+      "blender_name": "GF_Lift2_Door_L",
+      "category": "LIFT_LANDING",
+      "floor": 0,
+      "hinge_blender": [
+        -2.338,
+        1.939,
+        1.33
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "GF_Lift02_Door_R",
+      "blender_name": "GF_Lift2_Door_R",
+      "category": "LIFT_LANDING",
+      "floor": 0,
+      "hinge_blender": [
+        -1.777,
+        1.939,
+        1.33
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_ELEVATOR_SLIDE",
+      "collision_status": "SHAFT_SAFETY_BARRIER_SYNCED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "ENT_Slide_Door_E",
+      "blender_name": "ENT_Slide_Door_E",
+      "category": "MAIN_ENTRANCE_SLIDING",
+      "floor": 0,
+      "hinge_blender": [
+        0.7,
+        -8.24,
+        0.29
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_PROXIMITY_SLIDE",
+      "collision_status": "MOVING_KINEMATIC_LEAVES",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "ENT_Slide_Door_W",
+      "blender_name": "ENT_Slide_Door_W",
+      "category": "MAIN_ENTRANCE_SLIDING",
+      "floor": 0,
+      "hinge_blender": [
+        -0.7,
+        -8.24,
+        0.29
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "AUTO_PROXIMITY_SLIDE",
+      "collision_status": "MOVING_KINEMATIC_LEAVES",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Garden_Pavilion_East_Frame",
+      "blender_name": "DOOR_GF_Garden_Pavilion_East_Frame",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Garden_Pavilion_East_Glass",
+      "blender_name": "DOOR_GF_Garden_Pavilion_East_Glass",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Grand_Lobby_Entrance_Frame",
+      "blender_name": "DOOR_GF_Grand_Lobby_Entrance_Frame",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        -8.35,
+        1.919
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Grand_Lobby_Entrance_Glass",
+      "blender_name": "DOOR_GF_Grand_Lobby_Entrance_Glass",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        -8.35,
+        1.919
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Parking_Access_West_Frame",
+      "blender_name": "DOOR_GF_Parking_Access_West_Frame",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "DOOR_GF_Parking_Access_West_Glass",
+      "blender_name": "DOOR_GF_Parking_Access_West_Glass",
+      "category": "COMMON_ACCESS",
+      "floor": 0,
+      "hinge_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    },
+    {
+      "door_id": "ROOF_Lift_MR_Door_Leaf",
+      "blender_name": "ROOF_Lift_MR_Door_Leaf",
+      "category": "COMMON_ACCESS",
+      "floor": 11,
+      "hinge_blender": [
+        -0.71,
+        0.4,
+        36.736
+      ],
+      "open_raycast_blockers": [],
+      "animation_status": "CONFIGURED_STATIC_OR_HINGED",
+      "collision_status": "VERIFIED",
+      "browser_test_status": "PENDING_LIVE_BROWSER"
+    }
+  ]
+}

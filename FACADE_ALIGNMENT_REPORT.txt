@@ -1,0 +1,30 @@
+================================================================================
+FACADE & GALLERY ALIGNMENT REPORT - GREEN VALLEY RESIDENCES
+================================================================================
+Scope : Exterior Envelope, Windows, Lintels, Balconies, Glass Railings,
+        Common Passage Gallery, and Terrace Parapets across F01..F10 + Roof.
+
+1. HORIZONTAL FACADE & BALCONY ALIGNMENT (FLOOR_01 .. FLOOR_10)
+--------------------------------------------------------------------------------
+All 10 residential floors share identical X/Y bounding coordinates:
+- Overall Envelope X : [-15.5448, +15.5448] m across every floor F01..F10 (error = 0.000000 m)
+- Overall Envelope Y : [-10.1510, +13.8520] m across every floor F01..F10 (error = 0.000000 m)
+- Balcony Bounding X : [-13.4112, +13.4112] m across every floor F01..F10 (error = 0.000000 m)
+- Balcony Bounding Y : [-10.1510, +13.8520] m across every floor F01..F10 (error = 0.000000 m)
+  * Balconies appear cleanly on corner units Flat 01 (NW), Flat 03 (NE), Flat 04 (SW), Flat 06 (SE)
+    with matching deck slabs, glazing frames, and railings on every single floor 01..10.
+
+2. ROOF PARAPET SILHOUETTE ALIGNMENT
+--------------------------------------------------------------------------------
+- ROOF_PARAPETS follows the exact stepped exterior wall lines of Flat 01..06 + Stair 1/2
+  and the 4 recessed Duct/Light-Well courts (Y = +3.9079..+12.3280 & -8.6270..-0.2069 m)
+  with 0.2286 m beige masonry parapets (Z = 35.6616..36.8116 m) topped by dark charcoal coping
+  caps (Z = 36.8116..36.8816 m), maintaining uninterrupted vertical facade continuity from F01 to Roof.
+
+3. COMMON PASSAGE & GALLERY ALIGNMENT
+--------------------------------------------------------------------------------
+- Gallery Continuous Slab X : [-8.0010, +8.0010] m (16.0020 m connecting Stair 1 to Stair 2)
+- Gallery Y Bounds          : [-0.2069, +3.9079] m (6'-0" clear passage North of Lifts & East of Lifts)
+- Identical elevator landing door frames/leaves, apartment entrance doors, and gallery light fixtures
+  are vertically stacked with 0.000000 m XY drift across all 10 floors.
+================================================================================

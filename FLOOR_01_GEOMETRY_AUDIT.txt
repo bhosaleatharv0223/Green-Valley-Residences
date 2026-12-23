@@ -1,0 +1,49 @@
+================================================================================
+GREEN VALLEY RESIDENCES — FLOOR 01 GEOMETRY & STRUCTURAL COORDINATION AUDIT
+================================================================================
+Target Checkpoint : C:\Users\PC\Downloads\antigravity-blender-mcp-main\GREEN_VALLEY_RESIDENCES\01_BLEND_FILES\GREEN_VALLEY_RESIDENCES_FLOOR_01_TWO_LIFTS_FINAL.blend
+
+PART A — FLOOR 01 INTERNAL GEOMETRY & TOPOLOGY VERIFICATION
+  [PASS] Total Apartments         : 6 (Flat 01, 03, 04, 06 = 2 BHK; Flat 02, 05 = 1 BHK)
+  [PASS] Service Ducts            : 4 (Duct 1..4, 1.5240 x 2.4384 m empty shafts, 0 slab/furn inside)
+         Furniture hits inside ducts : 0
+         Slab hits inside ducts      : 0
+  [PASS] Passenger Lifts          : 2 side-by-side (LIFT 1 & LIFT 2, 2.4384 x 1.8288 m shafts + cabins)
+  [PASS] Staircases               : 2 perimeter staircases (West & East, 2.4384 m clear, rising to Z=6.858m)
+  [PASS] Common Passage           : Continuous, unobstructed 1.8288 m (6'-0") clear north of lifts
+  [PASS] Lift vs Stair Overlap    : 0 collisions
+  [PASS] Furniture vs Wall Overlap: 0 collisions
+
+PART B — GROUND FLOOR & STRUCTURAL COORDINATION CONFLICTS (OPTION A PRESERVATION)
+  Per approved Option A, existing Ground Floor (05_BUILDING_STRUCTURE, 10_LIFTS_AND_STAIRCASES)
+  was preserved UNTOUCHED as a visual reference. The following real structural conflicts EXIST
+  and are explicitly NOT resolved until a structural transfer / GF redesign stage:
+
+  1. LIFT SHAFT ALIGNMENT & DOOR ORIENTATION CONFLICT:
+     - Existing GF Lifts bbox : X[-2.045, 2.045], Y[1.33, 3.375] m, centered X=0, facing SOUTH (-Y).
+     - Approved F01 Lifts     : X[-6.172, -0.61], Y[-0.207, 2.079] m, shifted WEST, facing NORTH (+Y).
+     - Issue: Continuous vertical lift shafts cannot shift laterally at Floor 01 without GF relocation.
+
+  2. STAIRCASE ALIGNMENT CONFLICT:
+     - Existing GF Central Staircase : X[-2.42, 1.8], Y[3.39, 8.325] m, railing Zmax = 5.9076 m.
+     - Issue: GF central staircase punches upward into F01 Common Passage / Flat 02 zone; approved F01
+       Staircase 1 (West) & Staircase 2 (East) currently have no GF flights below Z = 3.6576 m.
+
+  3. GROUND FLOOR COLUMN ALIGNMENT CONFLICTS:
+     - STR_Col_GF_X3_Y2 (-2.2, -3.2) falls inside Lift2/Flat05 boundary!
+     - STR_Col_GF_X3_Y3 (-2.2, 3.6) falls inside Common/Open Passage!
+     - STR_Col_GF_X4_Y2 (2.2, -3.2) falls inside Lift2/Flat05 boundary!
+     - STR_Col_GF_X4_Y3 (2.2, 3.6) falls inside Common/Open Passage!
+
+  4. UNSUPPORTED CANTILEVERED PERIMETER WALLS, SLABS & BEAMS:
+     - West Outer Cantilever past GF X1 columns : 3.405 m (11.17 ft)
+     - East Outer Cantilever past GF X6 columns : 3.405 m (11.17 ft)
+     - North Outer Cantilever past GF Y4 columns: 3.188 m (10.46 ft) + 1.524 m balconies
+     - Issue: Outer bedrooms, bathrooms, kitchens and projecting balconies lack GF columns beneath.
+       Adding GF perimeter columns down to Z=0 would intersect ROAD_Parking_Approach (West) and
+       GARD_Lawn_Base (East). Structural engineering & foundation redesign are required.
+
+  5. FLOOR 01 BEAMS & SITE CLEARANCES:
+     - Above-slab Floor 02 underslung tie beams are not modeled (Floor 01 stops cleanly at F02 soffit Z=6.6294m).
+     - Site fixtures near X=+-15.5m (ROAD_Internal_Light_04_Pole, GARD_Tree_04/05, PLAY_Light_Pole_01)
+       and GF ENT_Portal_Frame (Zmax=6.56m) remain preserved for coordination.

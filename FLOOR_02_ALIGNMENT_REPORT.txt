@@ -1,0 +1,34 @@
+================================================================================
+GREEN VALLEY RESIDENCES — FLOOR 02 VERTICAL ALIGNMENT REPORT
+================================================================================
+Model File : C:\Users\PC\Downloads\antigravity-blender-mcp-main\GREEN_VALLEY_RESIDENCES\01_BLEND_FILES\GREEN_VALLEY_RESIDENCES_FLOOR_02_COMPLETED.blend
+Target Floor-to-Floor Offset : +3.2004 m (+10.50 ft = +10'-6")
+
+1. MESH-TO-MESH COMPARISON (FLOOR 01 vs FLOOR 02)
+   Paired Objects Compared  : 922
+   Max XY Lateral Deviation : 0.000001 m
+   Max Z Offset Error       : 0.000001 m
+   Max Bounding Dim Error   : 0.000002 m
+   Unexpected Differences   : 0
+   Omitted in F02 (Intentional Lift Cabin Cars inside Continuous Shafts): 12 objects (F01_Lift1_Cab_Floor, F01_Lift1_Cab_Wall_W, F01_Lift1_Cab_Wall_E, F01_Lift1_Cab_Wall_S ...)
+
+2. VERTICAL SLAB, WALL & STAIRCASE INTERFACE VERIFICATION
+   Floor 01 Slab Z                : 3.4290 .. 3.6576 m (FFL = 3.6576 m / 12'-0")
+   Floor 01 Wall Top Z            : 6.6294 m
+   Floor 02 Slab Bottom -> Top Z  : 6.6294 .. 6.8580 m (Gap/Overlap = 0.000000 m)
+   Floor 02 Wall Bottom -> Top Z  : 6.8580 .. 9.8298 m (Clear height = 2.9718 m / 9'-9")
+   F01 Stair 1 Step 10 Top Z/X    : Z=6.8580 m at X_east=-9.4488 m
+   F02 Stair 1 Entry Slab Z/X     : Z=6.8580 m at X_west=-9.4488 m (Delta Z=-0.0000 m, Delta X=0.0000 m)
+   F01 Stair 2 Step 10 Top Z/X    : Z=6.8580 m at X_west=9.4488 m
+   F02 Stair 2 Entry Slab Z/X     : Z=6.8580 m at X_east=9.4488 m (Delta Z=-0.0000 m, Delta X=0.0000 m)
+
+3. COLLECTION COMPARISON (FLOOR_01 vs FLOOR_02)
+   F01_SLABS            ( 30 objs)  <->  F02_SLABS            ( 30 objs)
+   F01_DUCTS            ( 16 objs)  <->  F02_DUCTS            ( 16 objs)
+   F01_BALCONIES        ( 68 objs)  <->  F02_BALCONIES        ( 68 objs)
+   F01_WALLS            (226 objs)  <->  F02_WALLS            (226 objs)
+   F01_FLATS            (120 objs)  <->  F02_FLATS            (120 objs)
+   F01_GALLERY          ( 37 objs)  <->  F02_GALLERY          ( 37 objs)
+   F01_LIFTS            ( 33 objs)  <->  F02_LIFTS            ( 21 objs)
+   F01_STAIRCASES       ( 80 objs)  <->  F02_STAIRCASES       ( 80 objs)
+   F01_DOORS_WINDOWS    (324 objs)  <->  F02_DOORS_WINDOWS    (324 objs)

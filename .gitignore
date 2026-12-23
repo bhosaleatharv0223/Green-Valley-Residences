@@ -1,0 +1,62 @@
+# Node / Build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+*.tsbuildinfo
+
+# Environment & credentials (never commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / Editor / Temp files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+*.tmp
+*.swp
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+WEB_APPLICATION/src_backup_before_new_doors/
+
+# Exclude bulky historical backup .blend checkpoints (only final master .blend is tracked)
+01_BLEND_FILES/*.blend
+!01_BLEND_FILES/GREEN_VALLEY_RESIDENCES_ALL_1BHK_HALL_WASHROOMS_REMOVED.blend
+
+# Exclude intermediate render/export archive folders not needed to run the web app
+05_RENDERS/
+06_ANIMATIONS/
+07_EXPORTS/
+EXPORTS/
+OUTPUT/
+PREVIEWS/
+SMALL_CITY_PREVIEWS/
+PREMIUM_TOWNSHIP_PREVIEWS/
+COMPLETE_BUILDING_PREVIEWS/
+COMPLETE_2BHK_PREVIEWS/
+ALL_40_2BHK_PREVIEWS/
+ALL_20_1BHK_PREVIEWS/
+ALL_DOORS_REMOVED_PREVIEWS/
+BEDROOM_F06_PREVIEWS/
+FINAL_LIVING_ROOM_PREVIEWS/
+FLAT06_HALL_KITCHEN_PREVIEWS/
+FLAT_DOORS_PREVIEWS/
+FLOOR_01_GALLERY_PREVIEWS/
+FLOOR_01_PREVIEWS/
+FLOOR_02_PREVIEWS/
+LIVING_ROOM_2BHK_PREVIEWS/
+MAIN_ENTRANCE_PREVIEWS/
+MECH_SYSTEM_PREVIEWS/
+WASHROOM_FIX_PREVIEWS/
+1BHK_F02_BEDROOM_BALCONY_PREVIEWS/
+1BHK_F05_PREVIEWS/
+1BHK_HALL_WASHROOM_REMOVAL_PREVIEWS/
+OLD_BALCONY_REMOVAL_PREVIEWS/

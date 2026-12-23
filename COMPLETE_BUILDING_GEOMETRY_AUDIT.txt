@@ -1,0 +1,43 @@
+================================================================================
+COMPLETE BUILDING GEOMETRY AUDIT - GREEN VALLEY RESIDENCES (GF + F01-F10 + ROOF)
+================================================================================
+Active Scene Blend: GREEN_VALLEY_RESIDENCES_COMPLETE_10_FLOORS.blend
+Audit Method      : Direct Blender 5.3.0 world-space bound_box, collection hierarchy,
+                    vertical raycast (depsgraph scene.ray_cast), and AABB overlap checks.
+
+1. OVERALL DIMENSIONS & ENVELOPE (FLOOR_01 .. FLOOR_10)
+--------------------------------------------------------------------------------
+- Main Building Footprint (X) : -15.5448 m to +15.5448 m (31.0896 m = 102.00 ft)
+- Main Building Footprint (Y) :  -8.6270 m to +12.3280 m (20.9550 m =  68.75 ft)
+- Overall Depth incl Balconies: -10.1510 m to +13.8520 m (24.0030 m =  78.75 ft)
+- Residential Elevation Span  : Z = 3.4290 m (F01 Slab Bottom) to 35.4330 m (F10 Wall Top)
+  (plus F10 Stair2_Rail_F2 upper landing rail reaching Z = 36.6011 m inside Roof Mumty)
+- Roof & Terrace Span         : Z = 35.4330 m (Roof Slab Bottom) to 39.9600 m (Lift Overrun Coping)
+
+2. APARTMENT DISTRIBUTION PER FLOOR (IDENTICAL ACROSS FLOOR_01..FLOOR_10)
+--------------------------------------------------------------------------------
+Per-floor unit mesh/object counts matched identically across all 10 floors:
+- Flat 01 (2 BHK, North-West) : 20 objects/floor
+- Flat 02 (1 BHK, North-Ctr)  : 17 objects/floor
+- Flat 03 (2 BHK, North-East) : 20 objects/floor
+- Flat 04 (2 BHK, South-West) : 20 objects/floor
+- Flat 05 (1 BHK, South-Ctr)  : 17 objects/floor
+- Flat 06 (2 BHK, South-East) : 20 objects/floor
+Total Residential Apartments  : 60 (40 x 2 BHK, 20 x 1 BHK)
+
+3. DUPLICATION & VISIBILITY INTEGRITY
+--------------------------------------------------------------------------------
+- FLOOR_03..FLOOR_10 created as linked duplicates sharing mesh/material datablocks of FLOOR_02
+  for optimal viewport/render memory on Intel Integrated Graphics (16 GB RAM).
+- Zero stationary Lift Cab objects placed on FLOOR_02..FLOOR_10 (only FLOOR_01 holds 12 *_Cab_*
+  objects inside the shaft; F02..F10 cab count = 0).
+- Zero hidden viewport or hidden render flags left on any FLOOR_01..FLOOR_10 or ROOF_AND_TERRACE object.
+
+4. VERIFIED ZERO-INTERSECTION CHECKS (UPPER TOWER & ROOF)
+--------------------------------------------------------------------------------
+- Ducts 1..4 (Clear interior volumes): 0 mesh AABB or vertical raycast intersections across F01..F10 & Roof.
+- Lift 1 & Lift 2 Shafts (Clear interior F01 cab top -> Lift Machine Room Roof): 0 slab/screed/wall blockers.
+- Staircase 1 & 2 Flight-to-Landing Transitions (20 pairs, F01..F10 & F10->Roof): max Z error = 0.000004 m.
+- Documented Open Conflicts: Ground Floor structural grid and Ground Floor core alignment conflicts remain
+  untouched as inherited from Step 1 / FLOOR_01_GEOMETRY_AUDIT.txt (detailed in STRUCTURAL_COORDINATION_REPORT.txt).
+================================================================================
