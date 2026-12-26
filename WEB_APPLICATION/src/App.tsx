@@ -10,7 +10,8 @@ import {
   createInitialElevatorRuntime,
   snapshotElevator,
 } from './config/elevator';
-import { AppMode, ElevatorId, ElevatorSnapshot, ExploreViewMode, InteractionState, LightingMood, SpawnPreset } from './types/property';
+import { AppMode, ElevatorId, ElevatorSnapshot, ExploreViewMode, InteractionState, SpawnPreset } from './types/property';
+import { DEFAULT_TIME_HOUR } from './config/timeOfDay';
 import { SceneEnvironment } from './components/SceneEnvironment';
 import { ExteriorWorld } from './components/ExteriorWorld';
 import { InteractiveEntrance } from './components/InteractiveEntrance';
@@ -24,7 +25,15 @@ import {
   ApartmentExplorerOverlay3D,
   ApartmentFilterState,
 } from './components/ApartmentExplorerOverlay3D';
-import { ApartmentEntryTransition } from './components/ApartmentEntryTransition';
+import {
+  ApartmentEntryTransition,
+  EntryStageLabel,
+} from './components/ApartmentEntryTransition';
+import {
+  CinematicCloudIntro,
+  HERO_REVEAL_POS,
+  HERO_REVEAL_TARGET,
+} from './components/CinematicCloudIntro';
 import { ApartmentInfoCard } from './components/ApartmentInfoCard';
 import { RoomTourController } from './components/RoomTourController';
 import { RoomNavigationPanel } from './components/RoomNavigationPanel';
@@ -47,7 +56,7 @@ import {
 export default function App() {
   const [mode, setMode] = useState<AppMode>('home');
   const [viewMode, setViewMode] = useState<ExploreViewMode>('orbit');
-  const [lightingMood, setLightingMood] = useState<LightingMood>('blue_hour');
+  const [timeHour, setTimeHour] = useState<number>(DEFAULT_TIME_HOUR);
   const [pointerLocked, setPointerLocked] = useState(false);
   const [currentZone, setCurrentZone] = useState('Small City Masterplan — Aerial View');
   const [boomOpen, setBoomOpen] = useState(false);
@@ -71,6 +80,8 @@ export default function App() {
   const [hoverScreenPos, setHoverScreenPos] = useState<{ x: number; y: number } | null>(null);
   const [selectedApt, setSelectedApt] = useState<ApartmentRecord | null>(null);
   const [transitioningApt, setTransitioningApt] = useState<ApartmentRecord | null>(null);
+  const [entryStageLabel, setEntryStageLabel] = useState<EntryStageLabel | null>(null);
+  const [cloudIntroActive, setCloudIntroActive] = useState(false);
   const [activeAptInWalk, setActiveAptInWalk] = useState<ApartmentRecord | null>(null);
   const [scrollTourActive, setScrollTourActive] = useState(false);
   const [activeRoomIndex, setActiveRoomIndex] = useState(0);
@@ -109,8 +120,23 @@ export default function App() {
     setHoverScreenPos(null);
     setSelectedApt(null);
     setActiveAptInWalk(null);
+    setEntryStageLabel('Exterior Approach');
     setCurrentZone(`Flying to ${apt.tower} · Floor ${String(apt.floor).padStart(2, '0')} · Flat ${apt.flatNumber} Hall…`);
     setTransitioningApt(apt);
+  }, []);
+
+  const handleCloudIntroComplete = useCallback(() => {
+    setCloudIntroActive(false);
+    setViewMode('orbit');
+    setCurrentZone(`${SPAWN_PRESETS.aerialMasterplan.label} — ${SPAWN_PRESETS.aerialMasterplan.subtitle}`);
+    setSpawnTrigger((prev) => ({
+      preset: {
+        ...SPAWN_PRESETS.aerialMasterplan,
+        position: HERO_REVEAL_POS,
+        target: HERO_REVEAL_TARGET,
+      },
+      nonce: prev.nonce + 1,
+    }));
   }, []);
 
   const requestLock = useCallback(() => {
@@ -219,7 +245,12 @@ export default function App() {
       setViewMode(nextView);
       setMode('exploring');
       setCurrentZone(`${preset.label} — ${preset.subtitle}`);
-      setSpawnTrigger((prev) => ({ preset, nonce: prev.nonce + 1 }));
+      if (preset.id === 'aerialMasterplan') {
+        setCloudIntroActive(true);
+      } else {
+        setCloudIntroActive(false);
+        setSpawnTrigger((prev) => ({ preset, nonce: prev.nonce + 1 }));
+      }
       if (nextView === 'walk') {
         setTimeout(() => requestLock(), 80);
       } else if (document.pointerLockElement) {
@@ -334,12 +365,16 @@ export default function App() {
         }}
       >
         <HomeHeroCamera active={mode === 'home' && !showFloor1Preview} />
+        <CinematicCloudIntro
+          active={mode === 'exploring' && cloudIntroActive && !showFloor1Preview}
+          onComplete={handleCloudIntroComplete}
+        />
         <OrbitMasterplanController
-          active={mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && !transitioningApt}
+          active={mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && !transitioningApt && !cloudIntroActive}
           cameraTrigger={spawnTrigger}
         />
         <ApartmentExplorerOverlay3D
-          active={mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && !transitioningApt}
+          active={mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && !transitioningApt && !cloudIntroActive}
           filters={aptFilters}
           hoveredId={hoveredApt?.apartmentId ?? null}
           selectedId={selectedApt?.apartmentId ?? null}
@@ -348,7 +383,11 @@ export default function App() {
         />
         <ApartmentEntryTransition
           targetApartment={transitioningApt}
-          onComplete={handleEntryTransitionComplete}
+          onStageChange={setEntryStageLabel}
+          onComplete={(apt) => {
+            setEntryStageLabel(null);
+            handleEntryTransitionComplete(apt);
+          }}
         />
         <RoomTourController
           active={mode === 'exploring' && viewMode === 'walk' && scrollTourActive && !showFloor1Preview}
@@ -356,11 +395,11 @@ export default function App() {
           activeRoomIndex={activeRoomIndex}
           onChangeRoomIndex={handleSelectRoom}
         />
-        <SceneEnvironment mood={lightingMood} />
+        <SceneEnvironment timeHour={timeHour} />
 
         <Suspense fallback={null}>
           <Physics gravity={[0, -9.81, 0]}>
-            <ExteriorWorld mood={lightingMood} />
+            <ExteriorWorld timeHour={timeHour} />
             <InteractiveEntrance boomOpen={boomOpen} />
             <ElevatorSystem
               runtimesRef={elevatorRuntimesRef}
@@ -395,11 +434,11 @@ export default function App() {
         />
       )}
 
-      {mode === 'exploring' && !showFloor1Preview && (
+      {mode === 'exploring' && !showFloor1Preview && !cloudIntroActive && (
         <HudOverlay
           currentZone={currentZone}
           viewMode={viewMode}
-          lightingMood={lightingMood}
+          timeHour={timeHour}
           pointerLocked={pointerLocked || scrollTourActive}
           interactionHint={interactionHint}
           doorsOpen={false}
@@ -410,7 +449,7 @@ export default function App() {
           onCloseElevatorDoors={handleCloseElevatorDoors}
           onJumpToPreset={handleJumpToPreset}
           onToggleViewMode={handleToggleViewMode}
-          onChangeMood={setLightingMood}
+          onChangeTimeHour={setTimeHour}
           onRequestLock={requestLock}
           onToggleFullscreen={handleToggleFullscreen}
           onInteract={handleInteract}
@@ -420,7 +459,78 @@ export default function App() {
         />
       )}
 
-      {mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && (
+      {mode === 'exploring' && cloudIntroActive && !showFloor1Preview && (
+        <div className="fixed inset-0 z-30 pointer-events-none flex flex-col justify-between p-8">
+          <div className="text-center mt-10">
+            <div
+              style={{ color: '#C8A96A' }}
+              className="text-[11px] font-semibold uppercase tracking-[0.38em] drop-shadow-md"
+            >
+              Welcome To
+            </div>
+            <h2
+              style={{ color: '#F8FAFC' }}
+              className="mt-2 font-serif text-3xl md:text-5xl tracking-[0.14em] drop-shadow-2xl"
+            >
+              GREEN VALLEY RESIDENCES
+            </h2>
+          </div>
+          <div className="flex items-center justify-end">
+            <button
+              type="button"
+              id="btn-skip-cloud-intro"
+              onClick={handleCloudIntroComplete}
+              style={{
+                backgroundColor: 'rgba(17, 24, 39, 0.85)',
+                borderColor: 'rgba(200, 169, 106, 0.55)',
+                color: '#F8FAFC',
+              }}
+              className="pointer-events-auto rounded-xl border px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] shadow-2xl backdrop-blur-md transition hover:bg-[#24324A]"
+            >
+              Skip Intro →
+            </button>
+          </div>
+        </div>
+      )}
+
+      {mode === 'exploring' && transitioningApt && !showFloor1Preview && (
+        <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-30 flex items-center gap-3 pointer-events-auto">
+          <div
+            style={{
+              backgroundColor: 'rgba(17, 24, 39, 0.90)',
+              borderColor: 'rgba(200, 169, 106, 0.55)',
+            }}
+            className="rounded-full border px-5 py-2 text-xs font-medium tracking-wide text-[#F8FAFC] shadow-2xl backdrop-blur-md flex items-center gap-2.5"
+          >
+            <span className="inline-block w-2 h-2 rounded-full bg-[#C8A96A] animate-pulse" />
+            <span style={{ color: '#C8A96A' }} className="font-semibold uppercase tracking-wider text-[10px]">
+              {entryStageLabel ?? 'Approaching'}
+            </span>
+            <span style={{ color: '#AAB4C5' }}>
+              · Floor {String(transitioningApt.floor).padStart(2, '0')} · Flat {transitioningApt.flatNumber}
+            </span>
+          </div>
+          <button
+            type="button"
+            id="btn-skip-entry-flight"
+            onClick={() => {
+              const apt = transitioningApt;
+              setEntryStageLabel(null);
+              handleEntryTransitionComplete(apt);
+            }}
+            style={{
+              backgroundColor: 'rgba(23, 32, 51, 0.90)',
+              borderColor: 'rgba(200, 169, 106, 0.40)',
+              color: '#C8A96A',
+            }}
+            className="rounded-full border px-4 py-2 text-[11px] font-semibold uppercase tracking-wider shadow-xl backdrop-blur-md transition hover:bg-[#24324A]"
+          >
+            Skip
+          </button>
+        </div>
+      )}
+
+      {mode === 'exploring' && viewMode === 'orbit' && !showFloor1Preview && !cloudIntroActive && (
         <ApartmentInfoCard
           hoveredApt={hoveredApt}
           hoverScreenPos={hoverScreenPos}

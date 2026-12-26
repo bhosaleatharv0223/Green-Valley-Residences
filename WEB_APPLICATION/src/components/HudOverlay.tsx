@@ -1,12 +1,13 @@
 import { SPAWN_PRESETS } from '../config/zones';
-import { ElevatorId, ElevatorSnapshot, ExploreViewMode, InteractionState, LightingMood, SpawnPreset } from '../types/property';
+import { ElevatorId, ElevatorSnapshot, ExploreViewMode, InteractionState, SpawnPreset } from '../types/property';
 import { ElevatorControlPanel } from './ElevatorControlPanel';
 import { Floor1ApprovalStatus } from './Floor1PreviewSection';
+import { TimeOfDaySlider } from './TimeOfDaySlider';
 
 interface HudOverlayProps {
   currentZone: string;
   viewMode: ExploreViewMode;
-  lightingMood: LightingMood;
+  timeHour: number;
   pointerLocked: boolean;
   interactionHint: InteractionState | null;
   doorsOpen: boolean;
@@ -17,7 +18,7 @@ interface HudOverlayProps {
   onCloseElevatorDoors: (id: ElevatorId) => void;
   onJumpToPreset: (preset: SpawnPreset) => void;
   onToggleViewMode: () => void;
-  onChangeMood: (mood: LightingMood) => void;
+  onChangeTimeHour: (hour: number) => void;
   onRequestLock: () => void;
   onToggleFullscreen: () => void;
   onInteract: () => void;
@@ -29,7 +30,7 @@ interface HudOverlayProps {
 export function HudOverlay({
   currentZone,
   viewMode,
-  lightingMood,
+  timeHour,
   pointerLocked,
   interactionHint,
   activeCabSnapshot,
@@ -38,7 +39,7 @@ export function HudOverlay({
   onCloseElevatorDoors,
   onJumpToPreset,
   onToggleViewMode,
-  onChangeMood,
+  onChangeTimeHour,
   onRequestLock,
   onToggleFullscreen,
   onInteract,
@@ -71,27 +72,7 @@ export function HudOverlay({
               </button>
             ))}
           </div>
-          <div className="flex items-center gap-1 bg-navy-900/85 backdrop-blur-md border border-stone-700/60 rounded-xl p-1">
-            {([
-              { id: 'day', label: 'Day' },
-              { id: 'blue_hour', label: 'Blue Hour' },
-              { id: 'night', label: 'Night' },
-            ] as const).map((m) => (
-              <button
-                key={m.id}
-                type="button"
-                id={`btn-mood-${m.id}`}
-                onClick={() => onChangeMood(m.id)}
-                className={`px-2.5 py-1.5 rounded-lg text-[11px] font-medium transition ${
-                  lightingMood === m.id
-                    ? 'bg-champagne-400 text-navy-950 font-semibold'
-                    : 'text-stone-300 hover:bg-navy-800 hover:text-champagne-200'
-                }`}
-              >
-                {m.label}
-              </button>
-            ))}
-          </div>
+          <TimeOfDaySlider timeHour={timeHour} onChangeTimeHour={onChangeTimeHour} />
           <button
             type="button"
             id="btn-hud-toggle-mode"

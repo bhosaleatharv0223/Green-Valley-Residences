@@ -3,11 +3,11 @@ import { useGLTF } from '@react-three/drei';
 import { RigidBody, CuboidCollider } from '@react-three/rapier';
 import * as THREE from 'three';
 
-import { LightingMood } from '../types/property';
+import { evaluateSolarState } from '../config/timeOfDay';
 
 useGLTF.setDecoderPath('/draco/');
 
-const SMALL_CITY_MODEL_URL = '/models/GREEN_VALLEY_RESIDENCES_COMPLETE_SMALL_CITY.glb?v=20';
+const SMALL_CITY_MODEL_URL = '/models/GREEN_VALLEY_RESIDENCES_COMPLETE_SMALL_CITY.glb?v=21';
 
 const DYNAMIC_INTERACTIVE_PREFIXES = [
   'ENT_DoorLeaf_',
@@ -155,8 +155,8 @@ function matchesAny(name: string, list: string[], prefixMode = false): boolean {
   return false;
 }
 
-function configureSceneMaterials(root: THREE.Object3D, mood: LightingMood) {
-  const emissiveMul = mood === 'day' ? 0.12 : mood === 'blue_hour' ? 1.0 : 1.35;
+function configureSceneMaterials(root: THREE.Object3D, timeHour: number) {
+  const emissiveMul = evaluateSolarState(timeHour).emissiveMul;
   root.traverse((child) => {
     if ((child as THREE.Mesh).isMesh) {
       const mesh = child as THREE.Mesh;
@@ -215,7 +215,7 @@ function configureSceneMaterials(root: THREE.Object3D, mood: LightingMood) {
   });
 }
 
-function ApprovedBlenderScene({ mood }: { mood: LightingMood }) {
+function ApprovedBlenderScene({ timeHour }: { timeHour: number }) {
   const { scene } = useGLTF(SMALL_CITY_MODEL_URL);
 
   const { collidableScene, visualOnlyScene } = useMemo(() => {
@@ -244,15 +244,15 @@ function ApprovedBlenderScene({ mood }: { mood: LightingMood }) {
     });
     for (const o of dropFromVis) o.removeFromParent();
 
-    configureSceneMaterials(colRoot, mood);
-    configureSceneMaterials(visRoot, mood);
+    configureSceneMaterials(colRoot, timeHour);
+    configureSceneMaterials(visRoot, timeHour);
     return { collidableScene: colRoot, visualOnlyScene: visRoot };
   }, [scene]);
 
   useEffect(() => {
-    configureSceneMaterials(collidableScene, mood);
-    configureSceneMaterials(visualOnlyScene, mood);
-  }, [collidableScene, visualOnlyScene, mood]);
+    configureSceneMaterials(collidableScene, timeHour);
+    configureSceneMaterials(visualOnlyScene, timeHour);
+  }, [collidableScene, visualOnlyScene, timeHour]);
 
   return (
     <>
@@ -264,11 +264,11 @@ function ApprovedBlenderScene({ mood }: { mood: LightingMood }) {
   );
 }
 
-export function ExteriorWorld({ mood = 'blue_hour' }: { mood?: LightingMood }) {
+export function ExteriorWorld({ timeHour = 17.5 }: { timeHour?: number }) {
   return (
     <group name="GreenValleyWorld">
-      {/* Unified authoritative export directly from GREEN_VALLEY_RESIDENCES_PREMIUM_TOWNSHIP.blend */}
-      <ApprovedBlenderScene mood={mood} />
+      {/* Unified authoritative export directly from GREEN_VALLEY_RESIDENCES_ALL_2BHK_HALL_BATHROOMS_REMOVED.blend */}
+      <ApprovedBlenderScene timeHour={timeHour} />
 
       {/* Smooth invisible entrance ramp over front lobby threshold steps (Z=10.85 -> Z=8.35, Y=0.0 -> 0.28) */}
       <RigidBody type="fixed" colliders={false}>
