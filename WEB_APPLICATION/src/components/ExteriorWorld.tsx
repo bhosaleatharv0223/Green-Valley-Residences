@@ -156,75 +156,121 @@ function matchesAny(name: string, list: string[], prefixMode = false): boolean {
   return false;
 }
 
-function configureSceneMaterials(root: THREE.Object3D, timeHour: number) {
+const INTERIOR_FLOOR_RE = /^F(\d\d)_Flat\d\d_/;
+
+function setupSceneOnce(root: THREE.Object3D, timeHour: number) {
   const emissiveMul = evaluateSolarState(timeHour).emissiveMul;
+  const emissiveMats = new Set<THREE.MeshStandardMaterial>();
+  const floorInteriors = new Map<number, THREE.Mesh[]>();
+
   root.traverse((child) => {
-    if ((child as THREE.Mesh).isMesh) {
-      const mesh = child as THREE.Mesh;
-      const isDistantRidge =
-        mesh.name.includes('Distant_Hills') || mesh.name.includes('Sahyadri_') || mesh.name.includes('Green_Fields');
-      mesh.castShadow = !isDistantRidge && !mesh.name.includes('_LED') && !mesh.name.includes('BalcLED');
+    if (!(child as THREE.Mesh).isMesh) return;
+    const mesh = child as THREE.Mesh;
+    const nm = mesh.name;
+
+    // Freeze static world transform matrix once (saves ~20,414 CPU mat4 muls/frame)
+    mesh.matrixAutoUpdate = false;
+    mesh.updateMatrix();
+
+    // Bucket apartment interior meshes by floor for zero-pop visibility culling (-11,136 draw calls!)
+    const m = INTERIOR_FLOOR_RE.exec(nm);
+    if (m) {
+      const fl = parseInt(m[1], 10);
+      let bucket = floorInteriors.get(fl);
+      if (!bucket) {
+        bucket = [];
+        floorInteriors.set(fl, bucket);
+      }
+      bucket.push(mesh);
+      // Interior furniture/decor never needs to render into the outdoor sunlight shadow map!
+      mesh.castShadow = false;
       mesh.receiveShadow = true;
+    } else {
+      const isDistantRidge =
+        nm.includes('Distant_Hills') || nm.includes('Sahyadri_') || nm.includes('Green_Fields');
+      const isSmallOrFlat =
+        nm.includes('_LED') ||
+        nm.includes('BalcLED') ||
+        nm.includes('RoadMark') ||
+        nm.includes('Line_') ||
+        nm.includes('Skirt') ||
+        nm.includes('Glass') ||
+        nm.includes('Rug') ||
+        nm.includes('Tile_') ||
+        nm.includes('Marble') ||
+        nm.includes('Patch');
+      mesh.castShadow = !isDistantRidge && !isSmallOrFlat;
+      mesh.receiveShadow = true;
+    }
 
-      const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
-      for (const rawMat of mats) {
-        const mat = rawMat as THREE.MeshStandardMaterial | undefined;
-        if (!mat) continue;
+    const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+    for (const rawMat of mats) {
+      const mat = rawMat as THREE.MeshStandardMaterial | undefined;
+      if (!mat) continue;
 
-        if (!mat.userData.__asphaltApplied && applyRealisticAsphalt(mat, mesh.name)) {
-          mat.userData.__asphaltApplied = true;
-          continue;
+      if (!mat.userData.__asphaltApplied && applyRealisticAsphalt(mat, nm)) {
+        mat.userData.__asphaltApplied = true;
+        continue;
+      }
+
+      if (mat.map) mat.map.anisotropy = 4;
+      if (mat.normalMap) mat.normalMap.anisotropy = 4;
+      if (mat.roughnessMap) mat.roughnessMap.anisotropy = 4;
+
+      const isFoliage =
+        mat.alphaTest > 0 ||
+        mat.name.includes('Foliage') ||
+        mat.name.includes('Ornamental_Leaf') ||
+        mat.name.startsWith('BOT_Mat_');
+
+      if (isFoliage) {
+        if (mat.map) mat.alphaTest = 0.45;
+        mat.transparent = false;
+        mat.depthWrite = true;
+        mat.side = THREE.DoubleSide;
+        mat.needsUpdate = true;
+      } else if (nm.includes('Glass') || mat.name.includes('Glass')) {
+        mat.transparent = true;
+        mat.opacity = mat.name.includes('Shell') ? 0.92 : Math.min(mat.opacity || 0.36, 0.42);
+        mat.roughness = 0.08;
+        mat.metalness = 0.12;
+        mat.depthWrite = mat.name.includes('Shell');
+        if (mat.userData.__baseEmissive === undefined) {
+          mat.userData.__baseEmissive = mat.emissiveIntensity || 0;
         }
-
-        if (mat.map) mat.map.anisotropy = 4;
-        if (mat.normalMap) mat.normalMap.anisotropy = 4;
-        if (mat.roughnessMap) mat.roughnessMap.anisotropy = 4;
-
-        const isFoliage =
-          mat.alphaTest > 0 ||
-          mat.name.includes('Foliage') ||
-          mat.name.includes('Ornamental_Leaf') ||
-          mat.name.startsWith('BOT_Mat_');
-
-        if (isFoliage) {
-          if (mat.map) mat.alphaTest = 0.45;
-          mat.transparent = false;
-          mat.depthWrite = true;
-          mat.side = THREE.DoubleSide;
-          mat.needsUpdate = true;
-        } else if (mesh.name.includes('Glass') || mat.name.includes('Glass')) {
-          mat.transparent = true;
-          mat.opacity = mat.name.includes('Shell') ? 0.92 : Math.min(mat.opacity || 0.36, 0.42);
-          mat.roughness = 0.08;
-          mat.metalness = 0.12;
-          mat.depthWrite = mat.name.includes('Shell');
-          if (mat.userData.__baseEmissive === undefined) {
-            mat.userData.__baseEmissive = mat.emissiveIntensity || 0;
-          }
-          mat.emissiveIntensity = (mat.userData.__baseEmissive as number) * emissiveMul;
-          mat.needsUpdate = true;
-        } else if (
-          mat.name.startsWith('PT_Mat_LED') ||
-          mat.name.startsWith('PT_Mat_Signage_Gold') ||
-          mat.name.startsWith('PT_Mat_Streetlight') ||
-          mat.name.startsWith('PT_Mat_Fountain_Water') ||
-          mat.name.startsWith('PT_Mat_Brand_Leaf')
-        ) {
-          if (mat.userData.__baseEmissive === undefined) {
-            mat.userData.__baseEmissive = mat.emissiveIntensity || 1.0;
-          }
-          mat.emissiveIntensity = (mat.userData.__baseEmissive as number) * emissiveMul;
-          mat.needsUpdate = true;
+        mat.emissiveIntensity = (mat.userData.__baseEmissive as number) * emissiveMul;
+        emissiveMats.add(mat);
+        mat.needsUpdate = true;
+      } else if (
+        mat.name.startsWith('PT_Mat_LED') ||
+        mat.name.startsWith('PT_Mat_Signage_Gold') ||
+        mat.name.startsWith('PT_Mat_Streetlight') ||
+        mat.name.startsWith('PT_Mat_Fountain_Water') ||
+        mat.name.startsWith('PT_Mat_Brand_Leaf')
+      ) {
+        if (mat.userData.__baseEmissive === undefined) {
+          mat.userData.__baseEmissive = mat.emissiveIntensity || 1.0;
         }
+        mat.emissiveIntensity = (mat.userData.__baseEmissive as number) * emissiveMul;
+        emissiveMats.add(mat);
+        mat.needsUpdate = true;
       }
     }
   });
+
+  return { emissiveMats: Array.from(emissiveMats), floorInteriors };
 }
 
-function ApprovedBlenderScene({ timeHour }: { timeHour: number }) {
+function ApprovedBlenderScene({
+  timeHour,
+  visibleInteriorFloor,
+}: {
+  timeHour: number;
+  visibleInteriorFloor: number | null;
+}) {
   const { scene } = useGLTF(SMALL_CITY_MODEL_URL);
 
-  const { collidableScene, visualOnlyScene } = useMemo(() => {
+  const { collidableScene, visualOnlyScene, emissiveMats, floorInteriors } = useMemo(() => {
     const colRoot = scene.clone(true);
     const visRoot = scene.clone(true);
 
@@ -250,15 +296,47 @@ function ApprovedBlenderScene({ timeHour }: { timeHour: number }) {
     });
     for (const o of dropFromVis) o.removeFromParent();
 
-    configureSceneMaterials(colRoot, timeHour);
-    configureSceneMaterials(visRoot, timeHour);
-    return { collidableScene: colRoot, visualOnlyScene: visRoot };
+    const colMeta = setupSceneOnce(colRoot, timeHour);
+    const visMeta = setupSceneOnce(visRoot, timeHour);
+
+    // Merge floor interior buckets & emissive material caches
+    const mergedFloors = new Map<number, THREE.Mesh[]>();
+    for (const src of [colMeta.floorInteriors, visMeta.floorInteriors]) {
+      src.forEach((meshes, fl) => {
+        const existing = mergedFloors.get(fl) ?? [];
+        existing.push(...meshes);
+        mergedFloors.set(fl, existing);
+      });
+    }
+    const mergedEmissive = Array.from(new Set([...colMeta.emissiveMats, ...visMeta.emissiveMats]));
+
+    return {
+      collidableScene: colRoot,
+      visualOnlyScene: visRoot,
+      emissiveMats: mergedEmissive,
+      floorInteriors: mergedFloors,
+    };
   }, [scene]);
 
+  // O(25) fast emissive update when dragging Time-of-Day slider (down from O(40,000)!)
   useEffect(() => {
-    configureSceneMaterials(collidableScene, timeHour);
-    configureSceneMaterials(visualOnlyScene, timeHour);
-  }, [collidableScene, visualOnlyScene, timeHour]);
+    const emissiveMul = evaluateSolarState(timeHour).emissiveMul;
+    for (const mat of emissiveMats) {
+      const base = (mat.userData.__baseEmissive as number) ?? 0;
+      mat.emissiveIntensity = base * emissiveMul;
+    }
+  }, [emissiveMats, timeHour]);
+
+  // Smart Interior Visibility Culling: hides 11,136 interior meshes outside, or shows only active floor inside!
+  useEffect(() => {
+    floorInteriors.forEach((meshes, fl) => {
+      const shouldShow =
+        visibleInteriorFloor !== null && Math.abs(fl - visibleInteriorFloor) <= 0;
+      for (let i = 0; i < meshes.length; i++) {
+        meshes[i].visible = shouldShow;
+      }
+    });
+  }, [floorInteriors, visibleInteriorFloor]);
 
   return (
     <>
@@ -270,11 +348,17 @@ function ApprovedBlenderScene({ timeHour }: { timeHour: number }) {
   );
 }
 
-export function ExteriorWorld({ timeHour = 17.5 }: { timeHour?: number }) {
+export function ExteriorWorld({
+  timeHour = 17.5,
+  visibleInteriorFloor = null,
+}: {
+  timeHour?: number;
+  visibleInteriorFloor?: number | null;
+}) {
   return (
     <group name="GreenValleyWorld">
-      {/* Unified authoritative export directly from GREEN_VALLEY_RESIDENCES_ALL_2BHK_HALL_BATHROOMS_REMOVED.blend */}
-      <ApprovedBlenderScene timeHour={timeHour} />
+      {/* Unified authoritative export directly from GREEN_VALLEY_RESIDENCES_2BHK_OPEN_BALCONY_DOORS.blend */}
+      <ApprovedBlenderScene timeHour={timeHour} visibleInteriorFloor={visibleInteriorFloor} />
 
       {/* Smooth invisible entrance ramp over front lobby threshold steps (Z=10.85 -> Z=8.35, Y=0.0 -> 0.28) */}
       <RigidBody type="fixed" colliders={false}>

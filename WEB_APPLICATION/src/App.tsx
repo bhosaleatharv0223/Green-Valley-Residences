@@ -342,6 +342,13 @@ export default function App() {
     }
   }, []);
 
+  const activeInteriorFloor = useMemo(() => {
+    if (transitioningApt) return transitioningApt.floor;
+    if (activeAptInWalk) return activeAptInWalk.floor;
+    if (viewMode === 'walk' && playerFloor >= 1 && playerFloor <= 10) return playerFloor;
+    return null;
+  }, [transitioningApt, activeAptInWalk, viewMode, playerFloor]);
+
   const activeCabSnapshot = activeCabId ? elevatorSnapshots[activeCabId] : null;
 
   return (
@@ -349,12 +356,13 @@ export default function App() {
       <LoadingScreen />
 
       <Canvas
-        shadows
-        dpr={[1, 1.5]}
-        camera={{ fov: 56, near: 0.25, far: 1400, position: [-54.0, 122.0, 162.0] }}
+        shadows="percentage"
+        dpr={[1, 1.25]}
+        camera={{ fov: 56, near: 0.25, far: 1100, position: [-54.0, 122.0, 162.0] }}
         gl={{
           antialias: true,
           powerPreference: 'high-performance',
+          preserveDrawingBuffer: false,
           toneMapping: THREE.ACESFilmicToneMapping,
           toneMappingExposure: 1.0,
         }}
@@ -399,7 +407,7 @@ export default function App() {
 
         <Suspense fallback={null}>
           <Physics gravity={[0, -9.81, 0]}>
-            <ExteriorWorld timeHour={timeHour} />
+            <ExteriorWorld timeHour={timeHour} visibleInteriorFloor={activeInteriorFloor} />
             <InteractiveEntrance boomOpen={boomOpen} />
             <ElevatorSystem
               runtimesRef={elevatorRuntimesRef}

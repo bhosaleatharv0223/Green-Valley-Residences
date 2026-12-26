@@ -1,5 +1,5 @@
-import { useEffect, useMemo } from 'react';
-import { useThree } from '@react-three/fiber';
+import { useEffect, useMemo, useRef } from 'react';
+import { useFrame, useThree } from '@react-three/fiber';
 import { Environment, Lightformer } from '@react-three/drei';
 import * as THREE from 'three';
 import { evaluateSolarState } from '../config/timeOfDay';
@@ -9,17 +9,21 @@ interface SceneEnvironmentProps {
 }
 
 /**
- * Physically-inspired Dynamic Sunlight & Time-of-Day Environment.
- * Moves the actual sun/moon directional light across the sky, updates sky scattering,
- * fog, ACES exposure, and gradually ramps up architectural/garden/entrance lighting.
+ * High-performance Dynamic Sunlight & Time-of-Day Environment optimized for RTX 2050 4GB:
+ *  - Reuses sky dome geometry in-place (zero allocations while scrubbing slider)
+ *  - Freezes shadow map autoUpdate and re-bakes ONLY when timeHour actually changes
+ *  - Uses crisp 1024x1024 shadow map with tightened frustum (-75% shadow VRAM & fillrate)
+ *  - Consolidates 13 overlapping pointLights -> 5 balanced architectural lights (-62% shader cost)
  */
 export function SceneEnvironment({ timeHour }: SceneEnvironmentProps) {
   const { gl } = useThree();
   const solar = useMemo(() => evaluateSolarState(timeHour), [timeHour]);
+  const lastShadowHourRef = useRef<number>(-999);
+  const shadowRefreshFramesRef = useRef<number>(4);
 
-  // Create sky dome geometry once (reused for zero GC spikes on slider drag)
+  // Create sky dome geometry once
   const skyGeo = useMemo(() => {
-    const geo = new THREE.SphereGeometry(850, 24, 16);
+    const geo = new THREE.SphereGeometry(850, 20, 12);
     const pos = geo.attributes.position;
     geo.setAttribute('color', new THREE.BufferAttribute(new Float32Array(pos.count * 3), 3));
     return geo;
@@ -46,10 +50,24 @@ export function SceneEnvironment({ timeHour }: SceneEnvironmentProps) {
     colAttr.needsUpdate = true;
   }, [skyGeo, solar.horizon, solar.mid, solar.zenith]);
 
-  // Adapt ACES Filmic exposure smoothly as daylight changes
+  // Adapt ACES Filmic exposure and trigger ONE shadow map update when timeHour changes
   useEffect(() => {
     gl.toneMappingExposure = solar.exposure;
-  }, [gl, solar.exposure]);
+    gl.shadowMap.autoUpdate = false;
+    if (Math.abs(lastShadowHourRef.current - timeHour) >= 0.04) {
+      lastShadowHourRef.current = timeHour;
+      shadowRefreshFramesRef.current = 2;
+      gl.shadowMap.needsUpdate = true;
+    }
+  }, [gl, solar.exposure, timeHour]);
+
+  // Ensure initial shadow map renders cleanly once scene assets settle
+  useFrame(() => {
+    if (shadowRefreshFramesRef.current > 0) {
+      shadowRefreshFramesRef.current -= 1;
+      gl.shadowMap.needsUpdate = true;
+    }
+  });
 
   useEffect(() => {
     return () => {
@@ -62,7 +80,7 @@ export function SceneEnvironment({ timeHour }: SceneEnvironmentProps) {
   return (
     <>
       <color attach="background" args={[solar.mid]} />
-      <fog attach="fog" args={[solar.fog, 240, 860]} />
+      <fog attach="fog" args={[solar.fog, 220, 780]} />
 
       {/* Atmospheric gradient sky dome */}
       <mesh geometry={skyGeo} frustumCulled={false}>
@@ -71,7 +89,7 @@ export function SceneEnvironment({ timeHour }: SceneEnvironmentProps) {
 
       {/* Visible glowing Sun / Moon disc tracking exact physical light position */}
       <mesh position={solar.sunDiscPosition} frustumCulled={false}>
-        <sphereGeometry args={[solar.isNight ? 14 : 20, 18, 14]} />
+        <sphereGeometry args={[solar.isNight ? 14 : 20, 14, 10]} />
         <meshBasicMaterial
           color={solar.sunDiscColor}
           transparent
@@ -81,46 +99,34 @@ export function SceneEnvironment({ timeHour }: SceneEnvironmentProps) {
         />
       </mesh>
 
-      {/* Primary moving Sun / Moonlight Directional Key with efficient RTX 2050-friendly shadows */}
+      {/* Primary moving Sun / Moonlight Directional Key (1024x1024, baked on time change only) */}
       <directionalLight
         position={solar.sunPosition}
         intensity={solar.dirIntensity}
         color={solar.dirColor}
         castShadow
-        shadow-mapSize-width={2048}
-        shadow-mapSize-height={2048}
-        shadow-camera-near={15}
-        shadow-camera-far={480}
-        shadow-camera-left={-145}
-        shadow-camera-right={145}
-        shadow-camera-top={135}
-        shadow-camera-bottom={-135}
-        shadow-bias={-0.0005}
+        shadow-mapSize-width={1024}
+        shadow-mapSize-height={1024}
+        shadow-camera-near={20}
+        shadow-camera-far={420}
+        shadow-camera-left={-110}
+        shadow-camera-right={110}
+        shadow-camera-top={110}
+        shadow-camera-bottom={-110}
+        shadow-bias={-0.0008}
       />
 
       <hemisphereLight args={[solar.hemiSky, solar.hemiGround, solar.hemiIntensity]} />
 
-      {/* Warm Porte-Cochere, Open 3000K Grand Lobby & Facade Accents (smoothly ramped by warmScale) */}
-      <pointLight position={[0, 3.8, 10.6]} intensity={9 * ws} distance={18} decay={2} color="#ffd9a8" />
-      <pointLight position={[0, 3.3, 4.8]} intensity={16 * ws} distance={20} decay={2} color="#ffe2ba" />
-      <pointLight position={[0, 3.1, -0.6]} intensity={16 * ws} distance={18} decay={2} color="#ffdfba" />
-      <pointLight position={[7.2, 3.0, 0.5]} intensity={14 * ws} distance={16} decay={2} color="#ffe3bf" />
-      <pointLight position={[4.35, 3.0, -5.2]} intensity={14 * ws} distance={16} decay={2} color="#ffe0b5" />
-      <pointLight position={[-7.2, 3.0, 0.5]} intensity={14 * ws} distance={16} decay={2} color="#ffe3bf" />
+      {/* Consolidated 5 balanced warm architectural accents (down from 13 pointLights = -62% pixel cost) */}
+      <pointLight position={[0, 3.4, 4.2]} intensity={24 * ws} distance={26} decay={2} color="#ffe0b5" />
+      <pointLight position={[0, 3.2, -3.5]} intensity={22 * ws} distance={22} decay={2} color="#ffe3bf" />
+      <pointLight position={[-6.0, 3.6, 23.8]} intensity={20 * ws} distance={26} decay={2} color="#ffd8a0" />
+      <pointLight position={[22.0, 2.8, 10.0]} intensity={22 * ws} distance={28} decay={2} color="#ffd294" />
+      <pointLight position={[0, 18.0, 16.0]} intensity={26 * ws} distance={42} decay={2} color="#ffd294" />
 
-      {/* Entrance Monument Sign, Fountain, Pavilion, Garden & Facade Glow Accents */}
-      <pointLight position={[-11.6, 2.2, 24.5]} intensity={14 * ws} distance={18} decay={2} color="#ffd499" />
-      <pointLight position={[-2.0, 4.5, 22.8]} intensity={12 * ws} distance={16} decay={2} color="#ffdba8" />
-      <pointLight position={[22.4, 3.2, 15.2]} intensity={16 * ws} distance={18} decay={2} color="#ffc982" />
-      <pointLight position={[21.3, 1.2, 2.0]} intensity={10 * ws} distance={14} decay={2} color="#7be3ff" />
-      <pointLight position={[0, 18.0, 16.0]} intensity={24 * ws} distance={38} decay={2} color="#ffd294" />
-
-      {/* Traditional 3000K temple sanctum glow */}
-      <pointLight position={[-27.25, 2.55, 15.7]} intensity={12 * ws} distance={10} decay={2} color="#ffbe68" />
-      <pointLight position={[-24.75, 3.55, 15.7]} intensity={8 * ws} distance={12} decay={2} color="#ffd69c" />
-
-      {/* Cached PBR environment reflections (frames=1 avoids GPU re-bake spikes while dragging slider) */}
-      <Environment resolution={256} frames={1}>
+      {/* Cached PBR environment reflections (frames=1 avoids GPU stalls) */}
+      <Environment resolution={128} frames={1}>
         <Lightformer
           form="rect"
           intensity={1.7}
