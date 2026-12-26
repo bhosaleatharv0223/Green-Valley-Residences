@@ -4,10 +4,11 @@ import { RigidBody, CuboidCollider } from '@react-three/rapier';
 import * as THREE from 'three';
 
 import { evaluateSolarState } from '../config/timeOfDay';
+import { applyRealisticAsphalt } from '../config/asphaltMaterial';
 
 useGLTF.setDecoderPath('/draco/');
 
-const SMALL_CITY_MODEL_URL = '/models/GREEN_VALLEY_RESIDENCES_COMPLETE_SMALL_CITY.glb?v=21';
+const SMALL_CITY_MODEL_URL = '/models/GREEN_VALLEY_RESIDENCES_COMPLETE_SMALL_CITY.glb?v=22';
 
 const DYNAMIC_INTERACTIVE_PREFIXES = [
   'ENT_DoorLeaf_',
@@ -169,6 +170,11 @@ function configureSceneMaterials(root: THREE.Object3D, timeHour: number) {
       for (const rawMat of mats) {
         const mat = rawMat as THREE.MeshStandardMaterial | undefined;
         if (!mat) continue;
+
+        if (!mat.userData.__asphaltApplied && applyRealisticAsphalt(mat, mesh.name)) {
+          mat.userData.__asphaltApplied = true;
+          continue;
+        }
 
         if (mat.map) mat.map.anisotropy = 4;
         if (mat.normalMap) mat.normalMap.anisotropy = 4;
